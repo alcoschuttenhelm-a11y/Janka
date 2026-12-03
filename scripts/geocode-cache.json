@@ -9594,5 +9594,53 @@
   "Voorstraat en centrum, Egmond aan Zee": {
     "lat": 52.61867881,
     "lon": 4.63061929
+  },
+  "Bremen, Bremen": {
+    "lat": 51.85362923,
+    "lon": 4.51278565
+  },
+  "Park Drentheland, Zorgvlied": {
+    "lat": 52.75180122,
+    "lon": 5.96778501
+  },
+  "Emmen, Emmen": {
+    "lat": 52.74965272,
+    "lon": 6.96196045
+  },
+  "Stationsplein Roermond, Roermond": {
+    "lat": 51.19256247,
+    "lon": 5.99276509
+  },
+  "Museumpark Orientalis, Romeinse straat, Heilig Landstichting": {
+    "lat": 51.81283889,
+    "lon": 5.8944111
+  },
+  "Sint Bavoplein, kerkstraat, binnen in zaaltje en buiten op straat, Oosterzele (BE)": {
+    "lat": 52.75180122,
+    "lon": 5.96778501
+  },
+  "Klosterhof St. Mang, Füssen (D)": {
+    "lat": 52.75180122,
+    "lon": 5.96778501
+  },
+  "Binnenrijden, Tegenover Berkenlaan 18, Maasmechelen (BE)": {
+    "lat": 52.75180122,
+    "lon": 5.96778501
+  },
+  "Scaldis Sporthal, Gavere (BE)": {
+    "lat": 52.75180122,
+    "lon": 5.96778501
+  },
+  "Zalencentrum De Treemter, Balk": {
+    "lat": 52.75180122,
+    "lon": 5.96778501
+  },
+  "Maandereind, Ede (veluwe)": {
+    "lat": 52.0429611,
+    "lon": 5.66940557
+  },
+  "Bospaviljoen de Vallei, Den Helder": {
+    "lat": 52.9349689,
+    "lon": 4.73312906
   }
 }
