@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T11:38:15.678Z",
+  "generatedAt": "2026-12-06T11:34:46.893Z",
   "events": [
     {
       "id": "mm-kerstmarkt-bremen-marktplein-23-november-t-m-23-december-2026",
@@ -32,106 +32,6 @@
       "url": "https://marktenmeer.nl/markt/christmas-fair-vorden-4-5-6-december-2026/"
     },
     {
-      "id": "mm-braderie-wilhelminaplein-naaldwijk-5-december-2026",
-      "title": "Braderie Wilhelminaplein Naaldwijk – Zaterdag 5 december 2026",
-      "category": "braderie",
-      "lat": 51.99348498,
-      "lon": 4.20932923,
-      "date": "2026-12-05",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/braderie-wilhelminaplein-naaldwijk-5-december-2026/"
-    },
-    {
-      "id": "mm-lichtkunstfestival-zeelicht-flower-power-5-december-2026",
-      "title": "Lichtkunstfestival Zeelicht Flower Power in Zierikzee – 5 t/m 12 december 2026",
-      "category": "evenement",
-      "lat": 51.63409111,
-      "lon": 3.88897493,
-      "date": "2026-12-05",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/lichtkunstfestival-zeelicht-flower-power-5-december-2026/"
-    },
-    {
-      "id": "mm-kerstmarkt-linter-5-december-2026",
-      "title": "Kerstmarkt Linter – 5 december 2026",
-      "category": "markt",
-      "lat": 52.75180122,
-      "lon": 5.96778501,
-      "date": "2026-12-05",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/kerstmarkt-linter-5-december-2026/"
-    },
-    {
-      "id": "mm-snuffelmarkt-middelburg-5-december-2026",
-      "title": "Snuffelmarkt Middelburg – 5 december 2026",
-      "category": "markt",
-      "lat": 51.50315836,
-      "lon": 3.65083605,
-      "date": "2026-12-05T08:00:00+01:00",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/snuffelmarkt-middelburg-5-december-2026/"
-    },
-    {
-      "id": "mm-antiek-en-rommelmarkt-koning-albertplein-in-hamme-5-december-2026",
-      "title": "Antiek- en rommelmarkt Koning Albertplein in Hamme – 5 december 2026",
-      "category": "markt",
-      "lat": 52.75180122,
-      "lon": 5.96778501,
-      "date": "2026-12-05T08:00:00+01:00",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/antiek-en-rommelmarkt-koning-albertplein-in-hamme-5-december-2026/"
-    },
-    {
-      "id": "mm-weerselose-markt-zaterdagmarkt-in-weerselo-5-december-2026",
-      "title": "Weerselose Markt zaterdagmarkt in Weerselo – 5 december 2026",
-      "category": "markt",
-      "lat": 52.75180122,
-      "lon": 5.96778501,
-      "date": "2026-12-05T08:30:00+01:00",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/weerselose-markt-zaterdagmarkt-in-weerselo-5-december-2026/"
-    },
-    {
-      "id": "mm-pokemonkaartenbeurs-oudenaarde-5-december-2026",
-      "title": "Pokémonkaartenbeurs Oudenaarde – 5 december 2026",
-      "category": "evenement",
-      "lat": 52.75180122,
-      "lon": 5.96778501,
-      "date": "2026-12-05T09:30:00+01:00",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/pokemonkaartenbeurs-oudenaarde-5-december-2026/"
-    },
-    {
-      "id": "mm-boeken-en-schijfjesmarkt-5-december-2026",
-      "title": "Boeken- en schijfjesmarkt in Loppersum – 5 december 2026",
-      "category": "markt",
-      "lat": 53.3301174,
-      "lon": 6.73907713,
-      "date": "2026-12-05T09:30:00+01:00",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/boeken-en-schijfjesmarkt-5-december-2026/"
-    },
-    {
-      "id": "mm-xxl-platenbeurs-groningen-5-december-2026",
-      "title": "XXL Platenbeurs – Groningen – 5 december 2026",
-      "category": "evenement",
-      "lat": 52.75180122,
-      "lon": 5.96778501,
-      "date": "2026-12-05T10:00:00+01:00",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/xxl-platenbeurs-groningen-5-december-2026/"
-    },
-    {
-      "id": "mm-rommelmarkt-strijp-eindhoven-5-december-2026-t-struikske",
-      "title": "Rommelmarkt Strijp (’t Struikske Eindhoven) – 5 december 2026",
-      "category": "markt",
-      "lat": 52.75180122,
-      "lon": 5.96778501,
-      "date": "2026-12-05T10:00:00+01:00",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/rommelmarkt-strijp-eindhoven-5-december-2026-t-struikske/"
-    },
-    {
       "id": "mm-rommelbeurs-antiek-en-brocante-wieze-5-en-6-december-2026",
       "title": "Rommelbeurs (Antiek en Brocante) Wieze – 5 en 6 december 2026",
       "category": "evenement",
@@ -140,46 +40,6 @@
       "date": "2026-12-05T10:00:00+01:00",
       "source": "marktenmeer.nl",
       "url": "https://marktenmeer.nl/markt/rommelbeurs-antiek-en-brocante-wieze-5-en-6-december-2026/"
-    },
-    {
-      "id": "mm-boerenmarkt-vijzelstraat-leeuwarden-5-december-2026",
-      "title": "Boerenmarkt in de Vijzelstraat – Zaterdag 5 december 2026 – Leeuwarden",
-      "category": "markt",
-      "lat": 53.20514629,
-      "lon": 5.79852968,
-      "date": "2026-12-05T11:00:00+01:00",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/boerenmarkt-vijzelstraat-leeuwarden-5-december-2026/"
-    },
-    {
-      "id": "mm-victorian-christmas-fayre-5-december-2026",
-      "title": "Victorian Christmas Fayre in Zeijen – 5 en 6 december 2026",
-      "category": "markt",
-      "lat": 52.75180122,
-      "lon": 5.96778501,
-      "date": "2026-12-05T11:00:00+01:00",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/victorian-christmas-fayre-5-december-2026/"
-    },
-    {
-      "id": "mm-kerstmarkt-bourtange-5-december-2026",
-      "title": "Kerstmarkt Bourtange – 5 en 6 december 2026",
-      "category": "markt",
-      "lat": 53.00887658,
-      "lon": 7.18533146,
-      "date": "2026-12-05T11:00:00+01:00",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/kerstmarkt-bourtange-5-december-2026/"
-    },
-    {
-      "id": "mm-vintagebeurs-utrecht-5-december-2026",
-      "title": "Vintagebeurs Utrecht – 5 december 2026",
-      "category": "markt",
-      "lat": 52.75180122,
-      "lon": 5.96778501,
-      "date": "2026-12-05T12:00:00+01:00",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/vintagebeurs-utrecht-5-december-2026/"
     },
     {
       "id": "mm-kerstmarkt-ichthuskerk-alblasserdam-6-december-2026",
@@ -2592,6 +2452,96 @@
       "url": "https://marktenmeer.nl/markt/kerstlichtstoet-rummen-26-december-2026/"
     },
     {
+      "id": "mm-antiekmarkt-tongeren-27-december-2026",
+      "title": "Antiekmarkt Tongeren – 27 december 2026",
+      "category": "markt",
+      "lat": 51.59059195,
+      "lon": 5.29373009,
+      "date": "2026-12-27T07:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/antiekmarkt-tongeren-27-december-2026/"
+    },
+    {
+      "id": "mm-kofferbakverkoop-hoek-van-holland-27-december-2026",
+      "title": "Kofferbakverkoop Hoek van Holland – 27 december 2026",
+      "category": "evenement",
+      "lat": 51.97983088,
+      "lon": 4.12346644,
+      "date": "2026-12-27T08:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/kofferbakverkoop-hoek-van-holland-27-december-2026/"
+    },
+    {
+      "id": "mm-postzegel-en-muntenbeurs-veldhoven-oerle-27-december-2026",
+      "title": "Postzegel- en muntenbeurs in Veldhoven – Oerle op 27 december 2026",
+      "category": "evenement",
+      "lat": 51.41185654,
+      "lon": 5.38321431,
+      "date": "2026-12-27T09:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/postzegel-en-muntenbeurs-veldhoven-oerle-27-december-2026/"
+    },
+    {
+      "id": "mm-vlooienmarkt-goirle-27-december-2026",
+      "title": "Vlooienmarkt Goirle – 27 december 2026",
+      "category": "markt",
+      "lat": 51.51227457,
+      "lon": 5.03307,
+      "date": "2026-12-27T09:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/vlooienmarkt-goirle-27-december-2026/"
+    },
+    {
+      "id": "mm-antiek-rommelmarkt-te-de-panne-27-december-2026",
+      "title": "Antiek & Rommelmarkt te De Panne – 27 december 2026",
+      "category": "markt",
+      "lat": 52.19089283,
+      "lon": 5.39427987,
+      "date": "2026-12-27T09:30:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/antiek-rommelmarkt-te-de-panne-27-december-2026/"
+    },
+    {
+      "id": "mm-evenementenhal-hardenberg-vlooienmarkt-27-december-2026",
+      "title": "Evenementenhal Hardenberg – vlooienmarkt en braderie in Hardenberg (27 december 2026)",
+      "category": "braderie",
+      "lat": 53.13060127,
+      "lon": 6.57415851,
+      "date": "2026-12-27T10:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/evenementenhal-hardenberg-vlooienmarkt-27-december-2026/"
+    },
+    {
+      "id": "mm-platenbeurs-uitgeest-27-december-2026",
+      "title": "Platenbeurs Uitgeest – 27 december 2026",
+      "category": "markt",
+      "lat": 52.52342808,
+      "lon": 4.7286079,
+      "date": "2026-12-27T10:30:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/platenbeurs-uitgeest-27-december-2026/"
+    },
+    {
+      "id": "mm-de-tielse-platenmarkt-cultuurgebouw-zinder-27-december-2026",
+      "title": "De Tielse Platenmarkt in Tiel – 27 december 2026",
+      "category": "markt",
+      "lat": 51.88508236,
+      "lon": 5.40686009,
+      "date": "2026-12-27T11:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/de-tielse-platenmarkt-cultuurgebouw-zinder-27-december-2026/"
+    },
+    {
+      "id": "mm-kerstmarkt-the-day-after-renesse-27-december-2026",
+      "title": "Kerstmarkt The Day After Renesse – Renesse – 27 december 2026",
+      "category": "markt",
+      "lat": 51.74809298,
+      "lon": 3.76961858,
+      "date": "2026-12-27T13:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/kerstmarkt-the-day-after-renesse-27-december-2026/"
+    },
+    {
       "id": "mm-winter-wonderland-de-lier-11-december-2026",
       "title": "Winter Wonderland Christmasfair De Lier 2026 – Sfeervolle vrijdagavondmarkt op 11 december",
       "category": "markt",
@@ -2802,6 +2752,16 @@
       "url": "https://marktenmeer.nl/markt/dickens-festijn-12-december-2026/"
     },
     {
+      "id": "mm-vlooienmarkt-zeist-27-december-2026",
+      "title": "Vlooienmarkt Zeist – 27 december 2026",
+      "category": "markt",
+      "lat": 52.75180122,
+      "lon": 5.96778501,
+      "date": "2026-12-27T10:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/vlooienmarkt-zeist-27-december-2026/"
+    },
+    {
       "id": "mm-kerstmarkt-ulft-13-december-2026",
       "title": "Kerstmarkt Ulft – 13 december 2026",
       "category": "markt",
@@ -2952,14 +2912,14 @@
       "url": "https://marktenmeer.nl/markt/kerst-sfeer-bij-kepel-13-december-2026/"
     },
     {
-      "id": "mm-boekenmarkt-kerkelijk-centrum-bergen-op-zoom-5-december-2026",
-      "title": "Boekenmarkt Kerkelijk Centrum Bergen op Zoom – 5 december 2026",
+      "id": "mm-gezellige-overdekte-rommelmarkt-met-live-muziek-27-december-2026",
+      "title": "Gezellige overdekte rommelmarkt met live muziek in Kiel-windeweer – 27 december 2026",
       "category": "markt",
-      "lat": 51.49862938,
-      "lon": 4.31502712,
-      "date": "2026-12-05T11:00:00+01:00",
+      "lat": 53.11203043,
+      "lon": 6.77425439,
+      "date": "2026-12-27T10:00:00+01:00",
       "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/boekenmarkt-kerkelijk-centrum-bergen-op-zoom-5-december-2026/"
+      "url": "https://marktenmeer.nl/markt/gezellige-overdekte-rommelmarkt-met-live-muziek-27-december-2026/"
     },
     {
       "id": "mm-gezellige-overdekte-rommelmarkt-met-live-muziek-20-december-2026",
@@ -3000,16 +2960,6 @@
       "date": "2026-12-12",
       "source": "marktenmeer.nl",
       "url": "https://marktenmeer.nl/markt/kerstmarkt-varsselder-veldhunten-12-december-2026/"
-    },
-    {
-      "id": "mm-streekproductenmarkt-nienoord-in-leek-5-december-2026",
-      "title": "Streekproductenmarkt Nienoord in Leek – 5 december 2026",
-      "category": "markt",
-      "lat": 52.75180122,
-      "lon": 5.96778501,
-      "date": "2026-12-05T10:00:00+01:00",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/streekproductenmarkt-nienoord-in-leek-5-december-2026/"
     },
     {
       "id": "mm-kerstmarkt-boekelo-13-december-2026",
@@ -3220,6 +3170,16 @@
       "date": "2026-12-12T10:00:00+01:00",
       "source": "marktenmeer.nl",
       "url": "https://marktenmeer.nl/markt/kerstmarkt-zwijndrecht-12-december-2026/"
+    },
+    {
+      "id": "mm-grote-vlooienmarkt-jo-gerrishal-27-december-2026",
+      "title": "Grote Vlooienmarkt Jo Gerrishal Roermond – 27 december 2026",
+      "category": "markt",
+      "lat": 52.75180122,
+      "lon": 5.96778501,
+      "date": "2026-12-27T09:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/grote-vlooienmarkt-jo-gerrishal-27-december-2026/"
     },
     {
       "id": "mm-kerstmarkt-dn-haammaeker-13-december-2026",
@@ -3550,6 +3510,16 @@
       "date": "2026-12-19",
       "source": "marktenmeer.nl",
       "url": "https://marktenmeer.nl/markt/kerstmarkt-wijndomein-haksberg-19-december-2026/"
+    },
+    {
+      "id": "mm-winterbraderie-27-december-2026",
+      "title": "Winterbraderie in Egmond aan Zee – 27 december 2026",
+      "category": "braderie",
+      "lat": 52.62045336,
+      "lon": 4.62006269,
+      "date": "2026-12-27T11:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/winterbraderie-27-december-2026/"
     },
     {
       "id": "mm-kerstmarkt-en-inloopkerstconcert-olland-13-december-2026",
@@ -3922,16 +3892,6 @@
       "url": "https://marktenmeer.nl/markt/kerstmarkt-bourtange-12-december-2026/"
     },
     {
-      "id": "mm-winter-in-het-openluchtmuseum-5-december-2026",
-      "title": "Winter in het Openluchtmuseum in Arnhem – 5 december 2026 tot en met 10 januari 2027",
-      "category": "evenement",
-      "lat": 52.75180122,
-      "lon": 5.96778501,
-      "date": "2026-12-05T10:00:00+01:00",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/winter-in-het-openluchtmuseum-5-december-2026/"
-    },
-    {
       "id": "mm-mega-trodelmarkt-wunderland-kalkar-12-december-2026",
       "title": "MEGA TRÖDELMARKT WUNDERLAND KALKAR – 12 en 13 december 2026",
       "category": "markt",
@@ -4072,16 +4032,6 @@
       "url": "https://marktenmeer.nl/markt/bazaar-zuid-vol-leven-11-december-2026/"
     },
     {
-      "id": "mm-de-antilliaanse-kerstmarkt-5-december-2026",
-      "title": "De Antilliaanse kerstmarkt Rijswijk – 5 t/m 6 december 2026",
-      "category": "markt",
-      "lat": 52.75180122,
-      "lon": 5.96778501,
-      "date": "2026-12-05T12:00:00+01:00",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/de-antilliaanse-kerstmarkt-5-december-2026/"
-    },
-    {
       "id": "mm-goede-doelen-adventsmarkt-veere-2026-11-december-2026",
       "title": "Goede doelen – Adventsmarkt Veere – 11 en 12 december 2026",
       "category": "markt",
@@ -4200,16 +4150,6 @@
       "date": "2026-12-11T16:00:00+01:00",
       "source": "marktenmeer.nl",
       "url": "https://marktenmeer.nl/markt/kerstmarkt-kortessem-11-december-2026/"
-    },
-    {
-      "id": "mm-kerstmarkt-merksem-5-december-2026",
-      "title": "Kerstmarkt Merksem – 5 december 2026",
-      "category": "markt",
-      "lat": 52.75180122,
-      "lon": 5.96778501,
-      "date": "2026-12-05T15:00:00+01:00",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/kerstmarkt-merksem-5-december-2026/"
     },
     {
       "id": "mm-kerstmarkt-opdorp-12-december-2026",
@@ -4512,16 +4452,6 @@
       "url": "https://marktenmeer.nl/markt/mega-snuffelmarkt-gorinchem-20-december-2026/"
     },
     {
-      "id": "mm-kerstmarkt-oberviechtach-5-december-2026",
-      "title": "Kerstmarkt Oberviechtach – 5 december 2026",
-      "category": "markt",
-      "lat": 52.75180122,
-      "lon": 5.96778501,
-      "date": "2026-12-05T11:00:00+01:00",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/kerstmarkt-oberviechtach-5-december-2026/"
-    },
-    {
       "id": "mm-indoor-kerstmarkt-winkelcentrum-kastelenplein-eindhoven-19-december-2026",
       "title": "Indoor kerstmarkt Winkelcentrum Kastelenplein Eindhoven – 19 december 2026",
       "category": "markt",
@@ -4550,6 +4480,16 @@
       "date": "2026-12-06T13:00:00+01:00",
       "source": "marktenmeer.nl",
       "url": "https://marktenmeer.nl/markt/boekenmarkt-gertrudiskerk-ossendrecht-6-december-2026/"
+    },
+    {
+      "id": "mm-winterplein-callantsoog-2026-27-december-2026",
+      "title": "Winterplein Callantsoog – 27 december 2026",
+      "category": "evenement",
+      "lat": 52.83542195,
+      "lon": 4.69351351,
+      "date": "2026-12-27T12:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/winterplein-callantsoog-2026-27-december-2026/"
     },
     {
       "id": "mm-boerderaaj-kerstmarkt-13-december-2026",
@@ -4932,46 +4872,6 @@
       "url": "https://marktenmeer.nl/markt/vlissingen-schittert-19-december-2026/"
     },
     {
-      "id": "mm-bruisend-fortem-indoor-kerstmarkt-5-december-2026",
-      "title": "BRUISEND FORTEM indoor kerstmarkt Alveringem – 5 – 6 december 2026",
-      "category": "markt",
-      "lat": 52.75180122,
-      "lon": 5.96778501,
-      "date": "2026-12-05T14:00:00+01:00",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/bruisend-fortem-indoor-kerstmarkt-5-december-2026/"
-    },
-    {
-      "id": "mm-indoor-kerstmarkt-5-december-2026",
-      "title": "Indoor Kerstmarkt Berlare – 5-6 december 2026",
-      "category": "markt",
-      "lat": 52.75180122,
-      "lon": 5.96778501,
-      "date": "2026-12-05T13:00:00+01:00",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/indoor-kerstmarkt-5-december-2026/"
-    },
-    {
-      "id": "mm-kerstmarkt-opwijk-5-december-2026",
-      "title": "Kerstmarkt Opwijk – 5-6 december 2026",
-      "category": "markt",
-      "lat": 52.75180122,
-      "lon": 5.96778501,
-      "date": "2026-12-05T18:00:00+01:00",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/kerstmarkt-opwijk-5-december-2026/"
-    },
-    {
-      "id": "mm-kertmis-weekend-bij-plek-5-december-2026",
-      "title": "Kerstmarkt Hoeilaart – 5-6 december 2026",
-      "category": "markt",
-      "lat": 52.75180122,
-      "lon": 5.96778501,
-      "date": "2026-12-05T11:00:00+01:00",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/kertmis-weekend-bij-plek-5-december-2026/"
-    },
-    {
       "id": "mm-rommel-en-brocantebeurs-flanders-expo-6-december-2026",
       "title": "Rommel- en Brocantebeurs Gent – 6 december 2026",
       "category": "evenement",
@@ -5122,16 +5022,6 @@
       "url": "https://marktenmeer.nl/markt/christmas-fair-in-dokkum-11-december-2026/"
     },
     {
-      "id": "mm-lettermarkt-nieuw-zuid-5-december-2026",
-      "title": "Lettermarkt Nieuw Zuid Antwerpen – 5 december 2026",
-      "category": "markt",
-      "lat": 52.75180122,
-      "lon": 5.96778501,
-      "date": "2026-12-05T10:00:00+01:00",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/lettermarkt-nieuw-zuid-5-december-2026/"
-    },
-    {
       "id": "mm-vlooienmarkt-gorredijk-6-december-2026",
       "title": "Vlooienmarkt Gorredijk – 6 december 2026",
       "category": "markt",
@@ -5180,16 +5070,6 @@
       "date": "2026-12-12T14:00:00+01:00",
       "source": "marktenmeer.nl",
       "url": "https://marktenmeer.nl/markt/kerstmarkt-heemtuin-muntendam-12-december-2026/"
-    },
-    {
-      "id": "mm-rommelmarkt-iop-nederland-heinenoord-2026-5-december-2026",
-      "title": "Rommelmarkt Heinenoord – 5 december 2026",
-      "category": "markt",
-      "lat": 52.75180122,
-      "lon": 5.96778501,
-      "date": "2026-12-05T10:00:00+01:00",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/rommelmarkt-iop-nederland-heinenoord-2026-5-december-2026/"
     },
     {
       "id": "mm-antiek-en-brocante-ieper-brocante-van-a-tot-z-12-december-2026",
@@ -5752,6 +5632,16 @@
       "url": "https://marktenmeer.nl/markt/wintermarkt-hervormde-gemeente-12-december-2026/"
     },
     {
+      "id": "mm-vlooienmarkt-leiderdorp-27-december-2026",
+      "title": "Vlooienmarkt Leiderdorp – 27 december 2026",
+      "category": "markt",
+      "lat": 52.1678459,
+      "lon": 4.54144939,
+      "date": "2026-12-27T09:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/vlooienmarkt-leiderdorp-27-december-2026/"
+    },
+    {
       "id": "mm-kerstmarkt-kleistad-12-december-2026",
       "title": "Kerstmarkt Kleistad Amersfoort – 12 december 2026",
       "category": "markt",
@@ -5852,16 +5742,6 @@
       "url": "https://marktenmeer.nl/markt/kerststalexpositie-adventsmarkt-11-december-2026/"
     },
     {
-      "id": "mm-streekproductenmarkt-nienoord-5-december-2026",
-      "title": "Streekproductenmarkt Nienoord Leek – 5 december 2026",
-      "category": "markt",
-      "lat": 52.75180122,
-      "lon": 5.96778501,
-      "date": "2026-12-05T10:00:00+01:00",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/streekproductenmarkt-nienoord-5-december-2026/"
-    },
-    {
       "id": "mm-kerstmarkt-overdinkel-13-december-2026",
       "title": "Kerstmarkt Overdinkel – 13 december 2026",
       "category": "markt",
@@ -5930,6 +5810,16 @@
       "date": "2026-12-16T14:00:00+01:00",
       "source": "marktenmeer.nl",
       "url": "https://marktenmeer.nl/markt/woonst-rommelmarkt-de-warmste-week-16-december-2026/"
+    },
+    {
+      "id": "mm-antiek-brocante-rommelmarkt-indoor-outdoor-molecule-vichte-27-december-2026",
+      "title": "Antiek- en Brocantemarkt Molecule Vichte (Anzegem) – 27 december 2026",
+      "category": "markt",
+      "lat": 52.75180122,
+      "lon": 5.96778501,
+      "date": "2026-12-27T08:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/antiek-brocante-rommelmarkt-indoor-outdoor-molecule-vichte-27-december-2026/"
     },
     {
       "id": "mm-kerstmarkt-sonneheerdt-wolfheze-9-december-2026",
@@ -6032,16 +5922,6 @@
       "url": "https://marktenmeer.nl/markt/snuffelmarkt-6-december-2026/"
     },
     {
-      "id": "mm-kerstmarkt-madamvintage-5-december-2026",
-      "title": "Kerstmarkt Madamvintage Udenhout – 5 en 6 december 2026",
-      "category": "markt",
-      "lat": 52.75180122,
-      "lon": 5.96778501,
-      "date": "2026-12-05T10:00:00+01:00",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/kerstmarkt-madamvintage-5-december-2026/"
-    },
-    {
       "id": "mm-kerstbraderie-met-rommelmarkt-dorpshuis-de-zandput-serooskerke-12-december-2026",
       "title": "Kerstbraderie en rommelmarkt Serooskerke – 12 december 2026",
       "category": "braderie",
@@ -6082,16 +5962,6 @@
       "url": "https://marktenmeer.nl/markt/rommelmarkt-met-verkoop-van-tweedehandsartikelen-ten-behoeve-van-vrien-6-december-2026/"
     },
     {
-      "id": "mm-gezellige-rommelmarkt-5-december-2026",
-      "title": "Rommelmarkt Musselkanaal – 5 december 2026",
-      "category": "markt",
-      "lat": 52.75180122,
-      "lon": 5.96778501,
-      "date": "2026-12-05T10:00:00+01:00",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/gezellige-rommelmarkt-5-december-2026/"
-    },
-    {
       "id": "mm-rommelmarkt-en-boedelveiling-augustinusga-10-december-2026",
       "title": "Rommelmarkt en boedelveiling Augustinusga – 10 december 2026",
       "category": "markt",
@@ -6100,26 +5970,6 @@
       "date": "2026-12-10T16:00:00+01:00",
       "source": "marktenmeer.nl",
       "url": "https://marktenmeer.nl/markt/rommelmarkt-en-boedelveiling-augustinusga-10-december-2026/"
-    },
-    {
-      "id": "mm-parafanalia-vintagemarkt-5-december-2026",
-      "title": "Parafanalia Vintagemarkt Amsterdam – 5 december 2026",
-      "category": "markt",
-      "lat": 52.35011549,
-      "lon": 4.77430172,
-      "date": "2026-12-05T11:00:00+01:00",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/parafanalia-vintagemarkt-5-december-2026/"
-    },
-    {
-      "id": "mm-rommelmarkt-wijkcentrum-de-bokkefort-5-december-2026",
-      "title": "Rommelmarkt wijkcentrum De Bokkefort &#8216;s-Gravenhage – 5 december 2026",
-      "category": "markt",
-      "lat": 52.75180122,
-      "lon": 5.96778501,
-      "date": "2026-12-05T10:00:00+01:00",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/rommelmarkt-wijkcentrum-de-bokkefort-5-december-2026/"
     },
     {
       "id": "mm-winter-kerst-fair-2026-9-december-2026",
@@ -6202,16 +6052,6 @@
       "url": "https://marktenmeer.nl/markt/kerstmarkt-oosterzele-gijzenzele-12-december-2026/"
     },
     {
-      "id": "mm-inboedelverkoop-kwalitatieve-antiek-en-vintage-5-december-2026",
-      "title": "Inboedelverkoop antiek en vintage Maasmechelen – 5 – 6 december 2026",
-      "category": "evenement",
-      "lat": 52.75180122,
-      "lon": 5.96778501,
-      "date": "2026-12-05T11:00:00+01:00",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/inboedelverkoop-kwalitatieve-antiek-en-vintage-5-december-2026/"
-    },
-    {
       "id": "mm-winterse-boerenstreekmarkt-12-december-2026",
       "title": "Streekmarkt Balk – 12 december 2026",
       "category": "markt",
@@ -6242,24 +6082,24 @@
       "url": "https://marktenmeer.nl/markt/kerstmarkt-bij-bospaviljoen-de-vallei-18-december-2026/"
     },
     {
-      "id": "mm-najaarsmarkt-park-kasteel-wurfeld-5-december-2026",
-      "title": "Najaarsmarkt Park Kasteel Wurfeld Maaseik – 5 en 6 december 2026",
+      "id": "mm-kerstmarkt-hangaar-44-12-december-2026",
+      "title": "Kerstmarkt Glabbeek – 12 december 2026",
       "category": "markt",
       "lat": 52.75180122,
       "lon": 5.96778501,
-      "date": "2026-12-05T11:00:00+01:00",
+      "date": "2026-12-12T14:00:00+01:00",
       "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/najaarsmarkt-park-kasteel-wurfeld-5-december-2026/"
+      "url": "https://marktenmeer.nl/markt/kerstmarkt-hangaar-44-12-december-2026/"
     },
     {
-      "id": "ec-evenementenlijst.nl-14943",
-      "title": "Braderie zaterdag 5 december 2026 centrum Naaldwijk",
-      "category": "braderie",
+      "id": "mm-wintermarkt-wijkcentrum-t-centrum-spijkenisse-6-december-2026",
+      "title": "Wintermarkt Spijkenisse – 6 december",
+      "category": "markt",
       "lat": 52.75180122,
       "lon": 5.96778501,
-      "date": "2026-12-05T10:00:00",
-      "source": "evenementenlijst.nl",
-      "url": "https://evenementenlijst.nl/evenement/braderie-zaterdag-5-december-2026-centrum-naaldwijk/"
+      "date": "2026-12-06T10:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/wintermarkt-wijkcentrum-t-centrum-spijkenisse-6-december-2026/"
     },
     {
       "id": "ec-evenementenlijst.nl-11608",

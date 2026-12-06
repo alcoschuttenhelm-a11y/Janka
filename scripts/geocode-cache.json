@@ -9678,5 +9678,41 @@
   "Centrum Meise, Meise (BE)": {
     "lat": 52.75180122,
     "lon": 5.96778501
+  },
+  "Zaal De Boare, de Panne, De Panne": {
+    "lat": 52.19089283,
+    "lon": 5.39427987
+  },
+  "Dorpshuis de Zwaan, Uitgeest, Uitgeest": {
+    "lat": 52.52342808,
+    "lon": 4.7286079
+  },
+  "Cultuurgebouw Zinder, Tiel, Tiel": {
+    "lat": 51.88508236,
+    "lon": 5.40686009
+  },
+  "Sporthal De Dijnselburg, Zeist": {
+    "lat": 52.75180122,
+    "lon": 5.96778501
+  },
+  "Jo Gerrishal, Roermond": {
+    "lat": 52.75180122,
+    "lon": 5.96778501
+  },
+  "Centrum Egmond aan Zee, Egmond aan Zee": {
+    "lat": 52.62045336,
+    "lon": 4.62006269
+  },
+  "De Bloemerd, Leiderdorp": {
+    "lat": 52.1678459,
+    "lon": 4.54144939
+  },
+  "Evenementenhal Hangaar 44, Glabbeek (BE)": {
+    "lat": 52.75180122,
+    "lon": 5.96778501
+  },
+  "Wijkcentrum 't Centrum, Spijkenisse": {
+    "lat": 52.75180122,
+    "lon": 5.96778501
   }
 }
