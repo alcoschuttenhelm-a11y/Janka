@@ -9918,5 +9918,53 @@
   "Slachthuisterrein, Rockplein, Haarlem": {
     "lat": 52.3729068,
     "lon": 4.65084974
+  },
+  "Marktplein, Kapelle-op-den-bos (BE)": {
+    "lat": 51.47437183,
+    "lon": 3.96289797
+  },
+  "Gemeentepark Geluwe, Geluwe (BE)": {
+    "lat": 52.75180122,
+    "lon": 5.96778501
+  },
+  "Centrum Koersel, Koersel (BE)": {
+    "lat": 52.75180122,
+    "lon": 5.96778501
+  },
+  "Brabanthal, Leuven (BE)": {
+    "lat": 52.75180122,
+    "lon": 5.96778501
+  },
+  "Heist-op-den-Berg (BE), Heist-op-den-Berg (BE)": {
+    "lat": 51.29631439,
+    "lon": 6.09095081
+  },
+  "Gemeenteplein, Nieuwerkerken (BE)": {
+    "lat": 52.75180122,
+    "lon": 5.96778501
+  },
+  "Park Doelenpad, Rijkevorsel (BE)": {
+    "lat": 52.75180122,
+    "lon": 5.96778501
+  },
+  "De Coninckplein, Antwerpen (BE)": {
+    "lat": 52.75180122,
+    "lon": 5.96778501
+  },
+  "Parochiezaal Schorvoort, Turnhout (BE)": {
+    "lat": 52.75180122,
+    "lon": 5.96778501
+  },
+  "De Groene Hoek, Purmerend": {
+    "lat": 52.75180122,
+    "lon": 5.96778501
+  },
+  "Liemerije, Zevenaar": {
+    "lat": 52.75180122,
+    "lon": 5.96778501
+  },
+  "Zwijnenburg Mode, Meerkerk": {
+    "lat": 52.75180122,
+    "lon": 5.96778501
   }
 }
