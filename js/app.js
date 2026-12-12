@@ -35,6 +35,23 @@ function categoryLabel(cat) {
   return { markt: "Markt", evenement: "Evenement", braderie: "Braderie", kermis: "Kermis" }[cat] || "Onbekend";
 }
 
+// "marktenmeer.nl" of, als meerdere bronnen hetzelfde evenement kennen, "marktenmeer.nl + evenementenlijst.nl"
+function sourceLabel(item) {
+  return [item.source, ...(item.alsoSources || [])].join(" + ");
+}
+
+// "marktenmeer.nl 14 · OpenStreetMap 5" — een samengevoegd item telt voor al zijn bronnen
+function sourceSummary(items) {
+  const counts = {};
+  items.forEach(it => {
+    [it.source, ...(it.alsoSources || [])].forEach(s => { counts[s] = (counts[s] || 0) + 1; });
+  });
+  return Object.entries(counts)
+    .sort((a, b) => b[1] - a[1])
+    .map(([name, n]) => `${name} ${n}`)
+    .join(" · ");
+}
+
 function renderList(items) {
   resultList.innerHTML = "";
   if (items.length === 0) {
@@ -48,7 +65,7 @@ function renderList(items) {
       <div class="title">${escapeHtml(it.title)}</div>
       <div class="meta">
         <span class="badge">${escapeHtml(categoryLabel(it.category))}</span>
-        ${it.distanceKm.toFixed(1)} km · ${escapeHtml(it.dateLabel || "")} · ${escapeHtml(it.source)}
+        ${it.distanceKm.toFixed(1)} km · ${escapeHtml(it.dateLabel || "")} · ${escapeHtml(sourceLabel(it))}
       </div>`;
     resultList.appendChild(li);
   });
@@ -85,7 +102,8 @@ async function loadAndRender() {
   const errorNote = errors.length
     ? ` (niet bereikbaar: ${errors.map(e => e.split(":")[0]).join(", ")})`
     : "";
-  setStatus(`${filtered.length} resultaten binnen ${currentSettings.radiusKm} km${hiddenNote}${errorNote}`);
+  const summary = filtered.length ? ` — ${sourceSummary(filtered)}` : "";
+  setStatus(`${filtered.length} resultaten binnen ${currentSettings.radiusKm} km${hiddenNote}${errorNote}${summary}`);
 }
 
 function usePosition(lat, lon) {

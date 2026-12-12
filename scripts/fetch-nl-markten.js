@@ -46,10 +46,15 @@ function addDays(dateStr, days) {
   return d.toISOString().slice(0, 10);
 }
 
+// Decodeert numerieke (&#8216; / &#x2018;) en de gangbare benoemde HTML-entiteiten.
+// &amp; als laatste, zodat "&amp;quot;" niet dubbel gedecodeerd wordt.
 function decodeHtmlEntities(str) {
+  const named = { nbsp: " ", quot: '"', apos: "'", lt: "<", gt: ">", hellip: "…", ndash: "–", mdash: "—", lsquo: "‘", rsquo: "’", ldquo: "“", rdquo: "”" };
   return str
-    .replace(/&#8211;/g, "–").replace(/&#8217;/g, "'").replace(/&amp;/g, "&")
-    .replace(/&nbsp;/g, " ").replace(/&#038;/g, "&").replace(/&quot;/g, '"');
+    .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
+    .replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
+    .replace(/&([a-z]+);/gi, (m, name) => (name.toLowerCase() in named ? named[name.toLowerCase()] : m))
+    .replace(/&amp;/g, "&");
 }
 
 function guessCategory(title, description = "") {

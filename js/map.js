@@ -36,7 +36,7 @@ const AppMap = (() => {
     items.forEach(it => {
       const marker = L.marker([it.lat, it.lon]);
       const link = it.url ? `<br><a href="${it.url}" target="_blank" rel="noopener">Meer info</a>` : "";
-      marker.bindPopup(`<b>${escapeHtml(it.title)}</b><br>${escapeHtml(it.dateLabel || "")}<br>${it.distanceKm.toFixed(1)} km — ${escapeHtml(it.source)}${link}`);
+      marker.bindPopup(`<b>${escapeHtml(it.title)}</b><br>${escapeHtml(it.dateLabel || "")}<br>${it.distanceKm.toFixed(1)} km — ${escapeHtml([it.source, ...(it.alsoSources || [])].join(" + "))}${link}`);
       marker.addTo(markersLayer);
     });
   }

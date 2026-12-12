@@ -35,8 +35,55 @@ const DataSources = (() => {
     }
   }
 
-  // --- OpenStreetMap Overpass API: vaste marktlocaties (amenity=marketplace) ---
+  // --- OpenStreetMap: vaste marktlocaties (amenity=marketplace) ---
+  // Binnen Nederland (en omgeving) komen deze uit data/osm-markten.json, dagelijks vooraf
+  // opgehaald door GitHub Actions: snel en zonder belasting van de publieke Overpass-server.
+  // Daarbuiten (bv. op vakantie), of als het bestand niet te laden is, wordt Overpass live
+  // bevraagd. Deze box moet gelijk zijn aan BBOX in scripts/fetch-osm-markten.js.
+  const OSM_STATIC_BBOX = { south: 50.7, west: 3.3, north: 53.7, east: 7.3 };
+
+  function circleInsideStaticBbox(lat, lon, radiusKm) {
+    const dLat = radiusKm / 111;
+    const dLon = radiusKm / (111 * Math.cos(toRad(lat)));
+    return lat - dLat >= OSM_STATIC_BBOX.south && lat + dLat <= OSM_STATIC_BBOX.north &&
+      lon - dLon >= OSM_STATIC_BBOX.west && lon + dLon <= OSM_STATIC_BBOX.east;
+  }
+
+  async function fetchOsmMarketsStatic(lat, lon, radiusKm) {
+    const res = await fetchWithTimeout("data/osm-markten.json");
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    const data = await res.json();
+
+    return (data.markets || [])
+      .filter(m => distanceKm(lat, lon, m.lat, m.lon) <= radiusKm)
+      .map(m => {
+        const [, type, osmId] = /^osm-(\w+)-(\d+)$/.exec(m.id) || [];
+        return {
+          id: m.id,
+          title: m.title,
+          category: "markt",
+          lat: m.lat,
+          lon: m.lon,
+          date: null,
+          dateLabel: m.openingHours ? "Open: " + m.openingHours : "Vaste marktlocatie",
+          source: "OpenStreetMap",
+          url: type ? `https://www.openstreetmap.org/${type}/${osmId}` : null
+        };
+      });
+  }
+
   async function fetchOsmMarkets(lat, lon, radiusKm) {
+    if (circleInsideStaticBbox(lat, lon, radiusKm)) {
+      try {
+        return await fetchOsmMarketsStatic(lat, lon, radiusKm);
+      } catch (e) {
+        console.warn("OSM-bestand niet te laden, terugval op live Overpass:", e.message);
+      }
+    }
+    return fetchOsmMarketsLive(lat, lon, radiusKm);
+  }
+
+  async function fetchOsmMarketsLive(lat, lon, radiusKm) {
     const radiusM = Math.round(radiusKm * 1000);
     const query = `[out:json][timeout:25];(node["amenity"="marketplace"](around:${radiusM},${lat},${lon});way["amenity"="marketplace"](around:${radiusM},${lat},${lon}););out center tags;`;
 
@@ -256,14 +303,24 @@ const DataSources = (() => {
     // signaal voor hetzelfde evenement (verschillende NL-bronnen benoemen hetzelfde
     // evenement soms net anders) — daar telt de titel niet mee. Zonder datum (vaste
     // marktlocaties zoals OSM/Wikidata) blijft titel + locatie de dedup-sleutel.
-    const seen = new Set();
-    const deduped = items.filter(it => {
+    // Een dubbel item wordt niet weggegooid maar samengevoegd: de bron komt in `alsoSources`
+    // te staan, zodat de app laat zien dat meerdere bronnen dit evenement kennen.
+    const byKey = new Map();
+    items.forEach(it => {
       const locKey = it.lat.toFixed(3) + "-" + it.lon.toFixed(3);
       const key = it.date ? it.date.slice(0, 10) + "-" + locKey : it.title.toLowerCase() + "-" + locKey;
-      if (seen.has(key)) return false;
-      seen.add(key);
-      return true;
+      const existing = byKey.get(key);
+      if (!existing) {
+        it.alsoSources = [];
+        byKey.set(key, it);
+        return;
+      }
+      if (it.source !== existing.source && !existing.alsoSources.includes(it.source)) {
+        existing.alsoSources.push(it.source);
+      }
+      if (!existing.url && it.url) existing.url = it.url;
     });
+    const deduped = [...byKey.values()];
 
     deduped.forEach(it => { it.distanceKm = distanceKm(lat, lon, it.lat, it.lon); });
     deduped.sort((a, b) => a.distanceKm - b.distanceKm);

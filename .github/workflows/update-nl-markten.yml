@@ -23,11 +23,17 @@ jobs:
       - name: Haal NL markten op
         run: node scripts/fetch-nl-markten.js
 
+      # Eigen stap met continue-on-error: een haperende Overpass-server mag de (belangrijker)
+      # NL markten-update hierboven niet blokkeren; dan blijft het vorige OSM-bestand staan.
+      - name: Haal vaste OSM-markten op
+        continue-on-error: true
+        run: node scripts/fetch-osm-markten.js
+
       - name: Commit en push als er wijzigingen zijn
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/nl-markten.json scripts/geocode-cache.json
+          git add data/nl-markten.json data/osm-markten.json scripts/geocode-cache.json
           if git diff --cached --quiet; then
             echo "Geen wijzigingen, niets te committen."
           else

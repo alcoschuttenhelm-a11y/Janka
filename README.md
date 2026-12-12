@@ -20,7 +20,7 @@ client-side: geen eigen backend-server, geen scraping-infrastructuur om te onder
   - `service-worker.js` — offline app-shell caching + best-effort achtergrondsync
   - `manifest.json` — PWA-manifest (naam, iconen, kleuren)
   - `icons/` — app-iconen (192px, 512px)
-  - `data/nl-markten.json` — dagelijks ververst door GitHub Actions, zie hieronder
+  - `data/nl-markten.json` en `data/osm-markten.json` — dagelijks ververst door GitHub Actions, zie hieronder
   - `scripts/fetch-nl-markten.js` + `scripts/geocode-cache.json` — het ophaal-/geocode-script
   - `.github/workflows/update-nl-markten.yml` — de dagelijkse GitHub Actions-workflow
   - `cf-worker/` — de Cloudflare Worker-proxy voor wattedoenin.nl (België/NL feesten)
@@ -32,7 +32,7 @@ datum landelijk dekt. Daarom combineert de app meerdere CORS-vriendelijke bronne
 
 | Bron | Dekking | Wat het levert | Sleutel nodig? |
 |---|---|---|---|
-| **OpenStreetMap Overpass API** | Wereldwijd | Vaste weekmarkt-locaties (`amenity=marketplace`) | Nee |
+| **OpenStreetMap** (Overpass) | Wereldwijd | Vaste weekmarkt-locaties (`amenity=marketplace`). In Nederland uit het dagelijks ververste `data/osm-markten.json`, daarbuiten live via Overpass | Nee |
 | **Wikidata** | Wereldwijd (wisselend compleet) | Aanvullende marktlocaties | Nee |
 | **Gemeente Amsterdam open data** | Alleen Amsterdam | Officiële weekmarkten met dagen | Nee |
 | **UiTdatabank (publiq)** | België (Vlaanderen/Brussel) | Actuele evenementen mét datum: markten, kermis, braderie, festivals | **Ja, gratis** |
@@ -72,6 +72,15 @@ sleutel nodig.
   draait dagelijks om 03:00 UTC en is ook handmatig te starten via de **Actions**-tab van de
   GitHub-repository ("Run workflow"). Gebruikt `actions/checkout@v5`, `actions/setup-node@v5`
   en Node 24 (Node 20 is bij GitHub Actions uitgefaseerd).
+- **Vaste OSM-markten:** [`scripts/fetch-osm-markten.js`](scripts/fetch-osm-markten.js) haalt in
+  dezelfde workflow alle `amenity=marketplace`-locaties voor Nederland + randgebied op (één
+  Overpass-verzoek per dag, met een herkenbare User-Agent en terugval op twee andere
+  Overpass-servers) en schrijft `data/osm-markten.json` (±700 markten, 86 KB). De app gebruikt
+  dit bestand zodra de hele zoekcirkel binnen die box valt (NL en een rand BE/DE); daarbuiten,
+  bv. op vakantie, of als het bestand niet laadt, vraagt de app Overpass live. De box staat
+  op twee plekken (`BBOX` in het script, `OSM_STATIC_BBOX` in `js/datasources.js`) en moet
+  gelijk blijven. De stap heeft `continue-on-error`, zodat een haperende Overpass-server de
+  NL markten-update niet blokkeert (dan blijft het oude OSM-bestand staan).
 - **Geocode-cache:** [`scripts/geocode-cache.json`](scripts/geocode-cache.json) — voorkomt dat
   elke dag alle locaties opnieuw geocodeerd worden; alleen nieuwe locaties worden aangevraagd
   bij PDOK.
@@ -149,6 +158,16 @@ Geen serverbeheer nodig: GitHub Pages ververst automatisch bij elke nieuwe push.
   app vaak genoeg gebruikt. Er is bewust géén eigen pushserver gebouwd (dat zou weer een
   server vereisen die iemand moet onderhouden) — dit is de afweging die hoort bij "geen
   backend, alles op de telefoon".
+
+## Meerdere bronnen voor hetzelfde evenement
+
+Kennen meerdere bronnen hetzelfde evenement (zelfde dag, vrijwel dezelfde locatie), dan toont
+de app één regel met alle bronnen, bv. "marktenmeer.nl + evenementenlijst.nl". De statusregel
+geeft per bron het aantal resultaten (een samengevoegd item telt voor al zijn bronnen), zodat
+je ziet wat elke bron bijdraagt. Let op: bijna alle Nederlandse items met datum komen
+momenteel van marktenmeer.nl — de andere bronnen hebben in een gegeven periode veel minder
+aanbod (op 12 dec. 2026: evenementenlijst.nl 5, wildro.nl 2, wattedoenin.nl 5 voor heel NL;
+marbo.nl 0 omdat de 2026-lijst voorbij is).
 
 ## "1 bron(nen) tijdelijk niet bereikbaar"
 
