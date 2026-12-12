@@ -70,7 +70,8 @@ sleutel nodig.
   externe packages nodig — gebruikt de ingebouwde `fetch`).
 - **Workflow:** [`.github/workflows/update-nl-markten.yml`](.github/workflows/update-nl-markten.yml),
   draait dagelijks om 03:00 UTC en is ook handmatig te starten via de **Actions**-tab van de
-  GitHub-repository ("Run workflow").
+  GitHub-repository ("Run workflow"). Gebruikt `actions/checkout@v5`, `actions/setup-node@v5`
+  en Node 24 (Node 20 is bij GitHub Actions uitgefaseerd).
 - **Geocode-cache:** [`scripts/geocode-cache.json`](scripts/geocode-cache.json) — voorkomt dat
   elke dag alle locaties opnieuw geocodeerd worden; alleen nieuwe locaties worden aangevraagd
   bij PDOK.
@@ -111,6 +112,21 @@ naar een server van ons.
 3. Tik op het menu (⋮) → **"Toevoegen aan startscherm"** / **"App installeren"**.
 4. Geef locatietoegang wanneer daarom gevraagd wordt.
 5. Optioneel: schakel meldingen in via het instellingen-scherm in de app.
+
+## Installeren op iPhone/iPad (iOS)
+
+1. Open de app-link in **Safari** (Chrome/Firefox op iOS tonen de installatie-optie niet).
+2. Tik op Deel (vierkantje met pijl) → **"Zet op beginscherm"**.
+3. Open de app voortaan via het icoon op je beginscherm.
+
+Beperkingen op iOS (gebaseerd op Apple/WebKit-documentatie, niet op een eigen test op een
+iOS-toestel):
+- Meldingen werken pas vanaf **iOS 16.4** en alleen als de app via het beginscherm-icoon is
+  geopend.
+- Achtergrondmeldingen (Periodic Background Sync) bestaan niet op iOS; de app slaat dit
+  automatisch over.
+- `index.html` bevat de iOS-specifieke meta-tags (`apple-mobile-web-app-capable`, titel,
+  statusbalk) voor een app-achtige weergave.
 
 ## Publiceren via GitHub Pages
 
