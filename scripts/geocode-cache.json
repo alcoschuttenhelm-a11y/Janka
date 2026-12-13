@@ -10002,5 +10002,29 @@
   "Ontmoetingscentrum, Ulrum": {
     "lat": 52.75180122,
     "lon": 5.96778501
+  },
+  "Sporthal Dillenburcht, Drunen, Drunen": {
+    "lat": 51.6681679,
+    "lon": 5.13483956
+  },
+  "Hessenhal, Hoog-Keppel, Hoog-Keppel": {
+    "lat": 52.0039336,
+    "lon": 6.20033551
+  },
+  "Sporthal De Schilp, Rijswijk, Rijswijk": {
+    "lat": 52.03619628,
+    "lon": 4.32603246
+  },
+  "Halles Saint-Géry, Brussel (BE)": {
+    "lat": 52.75180122,
+    "lon": 5.96778501
+  },
+  "Dorpsplein, Geffen": {
+    "lat": 51.74096721,
+    "lon": 5.46160791
+  },
+  "Dorpshuis Ons Huis, Zeerijp": {
+    "lat": 52.75180122,
+    "lon": 5.96778501
   }
 }
