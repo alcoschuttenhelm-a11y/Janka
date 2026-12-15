@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T18:43:01.563Z",
+  "generatedAt": "2026-12-15T22:45:50.893Z",
   "events": [
     {
       "id": "mm-kerstmarkt-bremen-marktplein-23-november-t-m-23-december-2026",
@@ -10,16 +10,6 @@
       "date": "2026-11-23",
       "source": "marktenmeer.nl",
       "url": "https://marktenmeer.nl/markt/kerstmarkt-bremen-marktplein-23-november-t-m-23-december-2026/"
-    },
-    {
-      "id": "mm-kerstmarkt-neeroeteren-14-december-2026",
-      "title": "Kerstmarkt Neeroeteren – 14 december 2026",
-      "category": "markt",
-      "lat": 52.75180122,
-      "lon": 5.96778501,
-      "date": "2026-12-14",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/kerstmarkt-neeroeteren-14-december-2026/"
     },
     {
       "id": "mm-maandelijkse-markt-in-st-vith-15-december-2026",
@@ -1690,16 +1680,6 @@
       "date": "2026-12-24T08:00:00+01:00",
       "source": "marktenmeer.nl",
       "url": "https://marktenmeer.nl/markt/kerstmarkt-24-december-2026/"
-    },
-    {
-      "id": "mm-kerstweek-bij-de-veensche-kas-14-december-2026",
-      "title": "Kerstweek bij De Veensche Kas Nijkerkerveen – 14 t/m 18 december 2026",
-      "category": "evenement",
-      "lat": 52.75180122,
-      "lon": 5.96778501,
-      "date": "2026-12-14T12:00:00+01:00",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/kerstweek-bij-de-veensche-kas-14-december-2026/"
     },
     {
       "id": "mm-vlooienmarkt-heemstede-3-januari-2027",
