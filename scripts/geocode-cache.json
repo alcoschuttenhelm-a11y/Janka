@@ -10050,5 +10050,33 @@
   "'t Hof van Assendelft / Museum Hoeksche Waard, Heinenoord": {
     "lat": 51.8246516,
     "lon": 4.47556305
+  },
+  "Kapel Overweersepolderdijk, Purmerend": {
+    "lat": 52.75180122,
+    "lon": 5.96778501
+  },
+  "Schuttersplein, Groessen": {
+    "lat": 51.93222461,
+    "lon": 6.02917194
+  },
+  "Buurthuis Lydia, Amsterdam": {
+    "lat": 52.75180122,
+    "lon": 5.96778501
+  },
+  "Ter Reede, Vlissingen (kust)": {
+    "lat": 52.75180122,
+    "lon": 5.96778501
+  },
+  "Dorpsplein, Westervoort": {
+    "lat": 51.96261659,
+    "lon": 5.96757608
+  },
+  "Museumdorp de Locht, Melderslo": {
+    "lat": 52.75180122,
+    "lon": 5.96778501
+  },
+  "Kloostertuin De Hemel, Nijmegen": {
+    "lat": 52.75180122,
+    "lon": 5.96778501
   }
 }
