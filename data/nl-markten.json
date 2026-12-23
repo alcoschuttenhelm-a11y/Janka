@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T10:12:10.818Z",
+  "generatedAt": "2026-12-23T09:40:15.841Z",
   "events": [
     {
       "id": "mm-kerstmarkt-bremen-marktplein-23-november-t-m-23-december-2026",
@@ -10,36 +10,6 @@
       "date": "2026-11-23",
       "source": "marktenmeer.nl",
       "url": "https://marktenmeer.nl/markt/kerstmarkt-bremen-marktplein-23-november-t-m-23-december-2026/"
-    },
-    {
-      "id": "mm-con-la-plaza-21-december-2026",
-      "title": "Con La Plaza in Tolbert – 21 en 22 december 2026",
-      "category": "markt",
-      "lat": 52.75180122,
-      "lon": 5.96778501,
-      "date": "2026-12-21",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/con-la-plaza-21-december-2026/"
-    },
-    {
-      "id": "mm-kerstmarkt-apeldoorn-binky-lichtjesfeest-21-22-december-2026",
-      "title": "Kerstmarkt Speelboerderij Binky Apeldoorn – 21 & 22 december 2026",
-      "category": "markt",
-      "lat": 52.75180122,
-      "lon": 5.96778501,
-      "date": "2026-12-21T14:00:00+01:00",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/kerstmarkt-apeldoorn-binky-lichtjesfeest-21-22-december-2026/"
-    },
-    {
-      "id": "mm-rommelmarkt-parking-ambulance-dienst-in-ramsel-22-december-2026",
-      "title": "Rommelmarkt Parking Ambulance Dienst in Ramsel – 22 december 2026",
-      "category": "markt",
-      "lat": 52.75180122,
-      "lon": 5.96778501,
-      "date": "2026-12-22T07:30:00+01:00",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/rommelmarkt-parking-ambulance-dienst-in-ramsel-22-december-2026/"
     },
     {
       "id": "mm-wintermarkt-op-de-ruiter-in-waasmunster-26-december-2026",
@@ -422,16 +392,6 @@
       "url": "https://marktenmeer.nl/markt/vlooienmarkt-heemstede-3-januari-2027/"
     },
     {
-      "id": "mm-winter-wonderland-21-december-2026",
-      "title": "Kerstmarkt Winter WonderLand Lommel – 21 december 2026 t/m 23 december 2026",
-      "category": "markt",
-      "lat": 52.75180122,
-      "lon": 5.96778501,
-      "date": "2026-12-21T13:00:00+01:00",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/winter-wonderland-21-december-2026/"
-    },
-    {
       "id": "mm-mega-kerst-snuffelmarkt-autotron-rosmalen-26-december-2026",
       "title": "Mega Kerst Snuffelmarkt Autotron Rosmalen – 26 december 2026",
       "category": "markt",
@@ -482,16 +442,6 @@
       "url": "https://marktenmeer.nl/markt/kerst-platen-en-cd-markt-westerlo-26-december-2026/"
     },
     {
-      "id": "mm-de-kerst-van-barbara-kruger-21-december-2026",
-      "title": "Kerstmarkt De Kerst van Barbara Kruger Antwerpen – 21-23 december 2026",
-      "category": "markt",
-      "lat": 52.75180122,
-      "lon": 5.96778501,
-      "date": "2026-12-21T09:00:00+01:00",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/de-kerst-van-barbara-kruger-21-december-2026/"
-    },
-    {
       "id": "mm-biologische-markt-roermond-23-december-2026",
       "title": "Biologische Markt Roermond",
       "category": "markt",
@@ -510,16 +460,6 @@
       "date": "2026-12-23T08:00:00+01:00",
       "source": "marktenmeer.nl",
       "url": "https://marktenmeer.nl/markt/curiosamarkt-heerlen-23-december-2026/"
-    },
-    {
-      "id": "mm-dinsdagmarkt-heerlen-22-december-2026",
-      "title": "Dinsdagmarkt Heerlen – 22 december 2026",
-      "category": "markt",
-      "lat": 50.88808439,
-      "lon": 5.97945875,
-      "date": "2026-12-22T08:30:00+01:00",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/dinsdagmarkt-heerlen-22-december-2026/"
     },
     {
       "id": "mm-boeken-antiek-markt-26-december-2026",
@@ -682,16 +622,6 @@
       "url": "https://marktenmeer.nl/markt/snuffelmarkt-veerplein-3-januari-2027/"
     },
     {
-      "id": "mm-kerstmarkt-kerkplein-malden-21-december-2026",
-      "title": "Kerstmarkt Kerkplein Malden – 21 t/m 23 december 2026",
-      "category": "markt",
-      "lat": 52.75180122,
-      "lon": 5.96778501,
-      "date": "2026-12-21T14:00:00+01:00",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/kerstmarkt-kerkplein-malden-21-december-2026/"
-    },
-    {
       "id": "mm-platen-cd-beurs-winter-editie-10-januari-2027",
       "title": "Platen & CD Beurs Winter Editie Ommen – 10 januari 2027",
       "category": "evenement",
@@ -770,6 +700,26 @@
       "date": "2027-01-06T09:00:00+01:00",
       "source": "marktenmeer.nl",
       "url": "https://marktenmeer.nl/markt/rommelmarkt-de-meeuw-6-januari-2027/"
+    },
+    {
+      "id": "mm-vlooienmarkt-braderie-veemarkthal-sneek-27-december-2026",
+      "title": "Vlooienmarkt Braderie Veemarkthal Sneek – 27 december 2026",
+      "category": "braderie",
+      "lat": 52.75180122,
+      "lon": 5.96778501,
+      "date": "2026-12-27T10:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/vlooienmarkt-braderie-veemarkthal-sneek-27-december-2026/"
+    },
+    {
+      "id": "mm-heerenhoeve-kerstmarkt-23-december-2026",
+      "title": "Heerenhoeve Kerstmarkt Heinkenszand – 23 december 2026",
+      "category": "markt",
+      "lat": 52.75180122,
+      "lon": 5.96778501,
+      "date": "2026-12-23T13:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/heerenhoeve-kerstmarkt-23-december-2026/"
     }
   ]
 }
