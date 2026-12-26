@@ -10198,5 +10198,21 @@
   "De Heerenhoeve, Heinkenszand": {
     "lat": 52.75180122,
     "lon": 5.96778501
+  },
+  "De Krooshof, Zijderveld": {
+    "lat": 52.75180122,
+    "lon": 5.96778501
+  },
+  "SOOS40, Helmond": {
+    "lat": 52.75180122,
+    "lon": 5.96778501
+  },
+  "Grietenijhûs Makkinga, Makkinga": {
+    "lat": 52.97714206,
+    "lon": 6.22576268
+  },
+  "Schiedam Centrum, Schiedam": {
+    "lat": 51.92675598,
+    "lon": 4.38526221
   }
 }

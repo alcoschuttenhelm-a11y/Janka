@@ -1,16 +1,6 @@
 {
-  "generatedAt": "2026-12-23T09:40:15.841Z",
+  "generatedAt": "2026-12-26T09:31:06.596Z",
   "events": [
-    {
-      "id": "mm-kerstmarkt-bremen-marktplein-23-november-t-m-23-december-2026",
-      "title": "Kerstmarkt Bremen Marktplein – 23 november t/m 23 december 2026",
-      "category": "markt",
-      "lat": 51.85362923,
-      "lon": 4.51278565,
-      "date": "2026-11-23",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/kerstmarkt-bremen-marktplein-23-november-t-m-23-december-2026/"
-    },
     {
       "id": "mm-wintermarkt-op-de-ruiter-in-waasmunster-26-december-2026",
       "title": "Wintermarkt Op de Ruiter in Waasmunster – 26 december 2026",
@@ -242,6 +232,16 @@
       "url": "https://marktenmeer.nl/markt/grote-vlooienmarkt-sporthal-a-gene-bek-heerlen-10-januari-2027/"
     },
     {
+      "id": "mm-rommelbeurs-antiek-en-brocante-16-januari-2027",
+      "title": "Rommelbeurs (Antiek en Brocante) in Wieze – 16 en 17 januari 2027",
+      "category": "evenement",
+      "lat": 52.75180122,
+      "lon": 5.96778501,
+      "date": "2027-01-16T10:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/rommelbeurs-antiek-en-brocante-16-januari-2027/"
+    },
+    {
       "id": "mm-flowerdome-eelde-vlooienmarkt-26-december-2026",
       "title": "Eelde Flowerdome vlooienmarkt – 26 december 2026",
       "category": "markt",
@@ -272,16 +272,6 @@
       "url": "https://marktenmeer.nl/markt/gezellige-overdekte-rommelmarkt-met-live-muziek-27-december-2026/"
     },
     {
-      "id": "mm-lichtjestocht-park-drentheland-23-december-2026",
-      "title": "Lichtjestocht Park Drentheland Zorgvlied – 23 december 2026",
-      "category": "evenement",
-      "lat": 52.75180122,
-      "lon": 5.96778501,
-      "date": "2026-12-23T17:00:00+01:00",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/lichtjestocht-park-drentheland-23-december-2026/"
-    },
-    {
       "id": "mm-grote-vlooienmarkt-jo-gerrishal-27-december-2026",
       "title": "Grote Vlooienmarkt Jo Gerrishal Roermond – 27 december 2026",
       "category": "markt",
@@ -290,6 +280,16 @@
       "date": "2026-12-27T09:00:00+01:00",
       "source": "marktenmeer.nl",
       "url": "https://marktenmeer.nl/markt/grote-vlooienmarkt-jo-gerrishal-27-december-2026/"
+    },
+    {
+      "id": "mm-binnenrommelmarkt-harderwijk-16-januari-2027",
+      "title": "Binnenrommelmarkt Harderwijk – 16 januari 2027",
+      "category": "markt",
+      "lat": 52.75180122,
+      "lon": 5.96778501,
+      "date": "2027-01-16T09:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/binnenrommelmarkt-harderwijk-16-januari-2027/"
     },
     {
       "id": "mm-sunday-market-westergas-3-januari-2027",
@@ -372,14 +372,24 @@
       "url": "https://marktenmeer.nl/markt/winterplein-callantsoog-2026-27-december-2026/"
     },
     {
-      "id": "mm-kerstmarkt-24-december-2026",
-      "title": "Kerstmarkt Emmen – 24 december 2026",
+      "id": "mm-binnen-rommelmarkt-zijderveld-16-januari-2027",
+      "title": "Binnen Rommelmarkt Zijderveld – 16 januari 2027",
       "category": "markt",
-      "lat": 52.74965272,
-      "lon": 6.96196045,
-      "date": "2026-12-24T08:00:00+01:00",
+      "lat": 52.75180122,
+      "lon": 5.96778501,
+      "date": "2027-01-16T10:00:00+01:00",
       "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/kerstmarkt-24-december-2026/"
+      "url": "https://marktenmeer.nl/markt/binnen-rommelmarkt-zijderveld-16-januari-2027/"
+    },
+    {
+      "id": "mm-helmondse-carnavalsbeurs-16-januari-2027",
+      "title": "Helmondse Carnavalsbeurs Helmond – 16 januari 2027",
+      "category": "evenement",
+      "lat": 52.75180122,
+      "lon": 5.96778501,
+      "date": "2027-01-16T10:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/helmondse-carnavalsbeurs-16-januari-2027/"
     },
     {
       "id": "mm-vlooienmarkt-heemstede-3-januari-2027",
@@ -412,6 +422,16 @@
       "url": "https://marktenmeer.nl/markt/korenfestival-2-januari-2027/"
     },
     {
+      "id": "mm-postzegelbeurs-makkinga-16-januari-2027",
+      "title": "Postzegelbeurs Makkinga – 16 januari 2027",
+      "category": "evenement",
+      "lat": 52.97714206,
+      "lon": 6.22576268,
+      "date": "2027-01-16T10:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/postzegelbeurs-makkinga-16-januari-2027/"
+    },
+    {
       "id": "mm-munten-postzegel-beurs-10-januari-2027",
       "title": "Munten/postzegel beurs Alkmaar – 10 januari 2027",
       "category": "evenement",
@@ -440,26 +460,6 @@
       "date": "2026-12-26T10:00:00+01:00",
       "source": "marktenmeer.nl",
       "url": "https://marktenmeer.nl/markt/kerst-platen-en-cd-markt-westerlo-26-december-2026/"
-    },
-    {
-      "id": "mm-biologische-markt-roermond-23-december-2026",
-      "title": "Biologische Markt Roermond",
-      "category": "markt",
-      "lat": 51.19256247,
-      "lon": 5.99276509,
-      "date": "2026-12-23T13:00:00+01:00",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/biologische-markt-roermond-23-december-2026/"
-    },
-    {
-      "id": "mm-curiosamarkt-heerlen-23-december-2026",
-      "title": "Curiosamarkt Heerlen – 23 december 2026",
-      "category": "markt",
-      "lat": 50.88808439,
-      "lon": 5.97945875,
-      "date": "2026-12-23T08:00:00+01:00",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/curiosamarkt-heerlen-23-december-2026/"
     },
     {
       "id": "mm-boeken-antiek-markt-26-december-2026",
@@ -712,14 +712,14 @@
       "url": "https://marktenmeer.nl/markt/vlooienmarkt-braderie-veemarkthal-sneek-27-december-2026/"
     },
     {
-      "id": "mm-heerenhoeve-kerstmarkt-23-december-2026",
-      "title": "Heerenhoeve Kerstmarkt Heinkenszand – 23 december 2026",
+      "id": "mm-gezellige-luikse-markt-3-januari-2027",
+      "title": "Gezellige Luikse Markt Schiedam – 3 januari 2027",
       "category": "markt",
-      "lat": 52.75180122,
-      "lon": 5.96778501,
-      "date": "2026-12-23T13:00:00+01:00",
+      "lat": 51.92675598,
+      "lon": 4.38526221,
+      "date": "2027-01-03T11:00:00+01:00",
       "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/heerenhoeve-kerstmarkt-23-december-2026/"
+      "url": "https://marktenmeer.nl/markt/gezellige-luikse-markt-3-januari-2027/"
     }
   ]
 }
