@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T09:54:39.860Z",
+  "generatedAt": "2026-12-27T14:05:48.267Z",
   "events": [
     {
       "id": "mm-antiekmarkt-tongeren-27-december-2026",
@@ -730,6 +730,16 @@
       "date": "2026-12-27T10:00:00+01:00",
       "source": "marktenmeer.nl",
       "url": "https://marktenmeer.nl/markt/evenementenhal-hardenberg-vlooienmarkt-27-december-2026/"
+    },
+    {
+      "id": "mm-van-hattummarkt-2027-16-januari-2027",
+      "title": "Van Hattummarkt Ellewoutsdijk – 16 januari 2027",
+      "category": "markt",
+      "lat": 52.75180122,
+      "lon": 5.96778501,
+      "date": "2027-01-16T13:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/van-hattummarkt-2027-16-januari-2027/"
     }
   ]
 }

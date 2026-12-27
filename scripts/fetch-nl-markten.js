@@ -269,16 +269,34 @@ async function geocodeAll(items) {
   return geocoded;
 }
 
+// Eén bron die faalt (netwerkfout, site tijdelijk onbereikbaar, ...) mag de andere bronnen
+// niet meeslepen: zonder dit zou één hapering de hele dagelijkse update laten mislukken en
+// data/nl-markten.json dus helemaal niet verversen (gebeurde op 25 dec. 2026 met
+// marktenmeer.nl — zie commit-geschiedenis). Bij een fout loggen we een waarschuwing en gaan
+// verder met een lege lijst voor die bron.
+async function fetchSourceSafely(label, promise) {
+  try {
+    return await promise;
+  } catch (e) {
+    console.warn(`[${label}] FOUT, deze bron wordt overgeslagen: ${e.message}`);
+    return [];
+  }
+}
+
 async function main() {
   const startDate = todayIso();
   const endDate = addDays(startDate, WINDOW_DAYS);
 
   let items = [];
-  items = items.concat(await fetchMarktenmeer(startDate, endDate));
+  items = items.concat(await fetchSourceSafely("marktenmeer.nl", fetchMarktenmeer(startDate, endDate)));
   for (const domain of EVENTS_CALENDAR_SITES) {
-    items = items.concat(await fetchEventsCalendarSite(domain, startDate, endDate));
+    items = items.concat(await fetchSourceSafely(domain, fetchEventsCalendarSite(domain, startDate, endDate)));
   }
-  items = items.concat(await fetchMarboMarkten());
+  items = items.concat(await fetchSourceSafely("marbo.nl", fetchMarboMarkten()));
+
+  if (items.length === 0) {
+    throw new Error("Alle bronnen faalden of leverden 0 events op — waarschijnlijk een netwerkprobleem; data/nl-markten.json wordt niet overschreven zodat de vorige, nog geldige versie blijft staan.");
+  }
 
   const geocoded = await geocodeAll(items);
 

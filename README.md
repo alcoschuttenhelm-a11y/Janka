@@ -169,6 +169,18 @@ momenteel van marktenmeer.nl — de andere bronnen hebben in een gegeven periode
 aanbod (op 12 dec. 2026: evenementenlijst.nl 5, wildro.nl 2, wattedoenin.nl 5 voor heel NL;
 marbo.nl 0 omdat de 2026-lijst voorbij is).
 
+## Als het dagelijkse bestand niet ververst is
+
+Elke bron in `scripts/fetch-nl-markten.js` wordt individueel afgevangen: faalt er één (bv. een
+netwerkstoring), dan wordt die overgeslagen en gaan de andere gewoon door — en schrijft het
+script nog steeds een `data/nl-markten.json` met de bronnen die wél lukten. Alleen als
+**alle** bronnen samen 0 events opleveren, stopt het script zonder iets te overschrijven (dan
+blijft het bestand van de vorige succesvolle run staan, in plaats van dat je op een lege
+app uitkomt). Check bij klachten eerst de [Actions-tab](https://github.com/alcoschuttenhelm-a11y/Janka/actions/workflows/update-nl-markten.yml):
+een losse mislukte run van een paar seconden is meestal een eenmalige netwerkhapering bij één
+bron (zoals op 25 dec. 2026 gebeurde met marktenmeer.nl, de dag erna liep het gewoon weer) —
+pas bij meerdere mislukte runs op rij is er echt iets structureels mis.
+
 ## "1 bron(nen) tijdelijk niet bereikbaar"
 
 Elke bron heeft een tijdslimiet van 20 seconden — komt er binnen die tijd geen antwoord (of
