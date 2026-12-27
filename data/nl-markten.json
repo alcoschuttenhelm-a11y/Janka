@@ -1,46 +1,6 @@
 {
-  "generatedAt": "2026-12-26T09:31:06.596Z",
+  "generatedAt": "2026-12-27T09:54:39.860Z",
   "events": [
-    {
-      "id": "mm-wintermarkt-op-de-ruiter-in-waasmunster-26-december-2026",
-      "title": "Wintermarkt Op de Ruiter in Waasmunster – 26 december 2026",
-      "category": "markt",
-      "lat": 52.75180122,
-      "lon": 5.96778501,
-      "date": "2026-12-26",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/wintermarkt-op-de-ruiter-in-waasmunster-26-december-2026/"
-    },
-    {
-      "id": "mm-weerselose-markt-zaterdagmarkt-in-weerselo-26-december-2026",
-      "title": "Weerselose Markt zaterdagmarkt in Weerselo – 26 december 2026",
-      "category": "markt",
-      "lat": 52.75180122,
-      "lon": 5.96778501,
-      "date": "2026-12-26T08:30:00+01:00",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/weerselose-markt-zaterdagmarkt-in-weerselo-26-december-2026/"
-    },
-    {
-      "id": "mm-antiek-rommelmarkt-te-merelbeke-26-december-2026",
-      "title": "Antiek & Rommelmarkt te Merelbeke – 26 december 2026",
-      "category": "markt",
-      "lat": 52.75180122,
-      "lon": 5.96778501,
-      "date": "2026-12-26T09:30:00+01:00",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/antiek-rommelmarkt-te-merelbeke-26-december-2026/"
-    },
-    {
-      "id": "mm-kerstlichtstoet-rummen-26-december-2026",
-      "title": "Kerstlichtstoet Rummen – 26 december 2026",
-      "category": "evenement",
-      "lat": 52.75180122,
-      "lon": 5.96778501,
-      "date": "2026-12-26T19:00:00+01:00",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/kerstlichtstoet-rummen-26-december-2026/"
-    },
     {
       "id": "mm-antiekmarkt-tongeren-27-december-2026",
       "title": "Antiekmarkt Tongeren – 27 december 2026",
@@ -90,16 +50,6 @@
       "date": "2026-12-27T09:30:00+01:00",
       "source": "marktenmeer.nl",
       "url": "https://marktenmeer.nl/markt/antiek-rommelmarkt-te-de-panne-27-december-2026/"
-    },
-    {
-      "id": "mm-evenementenhal-hardenberg-vlooienmarkt-27-december-2026",
-      "title": "Evenementenhal Hardenberg – vlooienmarkt en braderie in Hardenberg (27 december 2026)",
-      "category": "braderie",
-      "lat": 53.13060127,
-      "lon": 6.57415851,
-      "date": "2026-12-27T10:00:00+01:00",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/evenementenhal-hardenberg-vlooienmarkt-27-december-2026/"
     },
     {
       "id": "mm-de-tielse-platenmarkt-cultuurgebouw-zinder-27-december-2026",
@@ -242,14 +192,34 @@
       "url": "https://marktenmeer.nl/markt/rommelbeurs-antiek-en-brocante-16-januari-2027/"
     },
     {
-      "id": "mm-flowerdome-eelde-vlooienmarkt-26-december-2026",
-      "title": "Eelde Flowerdome vlooienmarkt – 26 december 2026",
+      "id": "mm-vlooienmarkt-goirle-17-januari-2027",
+      "title": "Vlooienmarkt Goirle – 17 januari 2027",
       "category": "markt",
-      "lat": 53.13060127,
-      "lon": 6.57415851,
-      "date": "2026-12-26T11:00:00+01:00",
+      "lat": 51.51227457,
+      "lon": 5.03307,
+      "date": "2027-01-17T09:00:00+01:00",
       "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/flowerdome-eelde-vlooienmarkt-26-december-2026/"
+      "url": "https://marktenmeer.nl/markt/vlooienmarkt-goirle-17-januari-2027/"
+    },
+    {
+      "id": "mm-antiek-rommelmarkt-te-deinze-17-januari-2027",
+      "title": "Antiek & Rommelmarkt te Deinze – 17 januari 2027",
+      "category": "markt",
+      "lat": 52.75180122,
+      "lon": 5.96778501,
+      "date": "2027-01-17T09:30:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/antiek-rommelmarkt-te-deinze-17-januari-2027/"
+    },
+    {
+      "id": "mm-vlooienmarkt-wormer-17-januari-2027",
+      "title": "Vlooienmarkt Wormer – 17 januari 2027",
+      "category": "markt",
+      "lat": 52.49984213,
+      "lon": 4.82634773,
+      "date": "2027-01-17T10:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/vlooienmarkt-wormer-17-januari-2027/"
     },
     {
       "id": "mm-vlooienmarkt-zeist-27-december-2026",
@@ -292,6 +262,16 @@
       "url": "https://marktenmeer.nl/markt/binnenrommelmarkt-harderwijk-16-januari-2027/"
     },
     {
+      "id": "mm-museum-market-17-januari-2027",
+      "title": "Museum Market Amsterdam – 17 januari 2027",
+      "category": "evenement",
+      "lat": 52.75180122,
+      "lon": 5.96778501,
+      "date": "2027-01-17T10:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/museum-market-17-januari-2027/"
+    },
+    {
       "id": "mm-sunday-market-westergas-3-januari-2027",
       "title": "Sunday Market Westergas Amsterdam – 3 januari 2027",
       "category": "markt",
@@ -302,14 +282,14 @@
       "url": "https://marktenmeer.nl/markt/sunday-market-westergas-3-januari-2027/"
     },
     {
-      "id": "mm-platenbeurs-stinkfoot-records-26-december-2026",
-      "title": "Platenbeurs Stinkfoot Records Vorselaar – 26 december 2026",
-      "category": "evenement",
+      "id": "mm-rommelmarkt-bij-wijkvereniging-groeneweg-17-januari-2027",
+      "title": "Rommelmarkt bij Wijkvereniging Groeneweg Schagen – 17 januari 2027",
+      "category": "markt",
       "lat": 52.75180122,
       "lon": 5.96778501,
-      "date": "2026-12-26T10:00:00+01:00",
+      "date": "2027-01-17T10:00:00+01:00",
       "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/platenbeurs-stinkfoot-records-26-december-2026/"
+      "url": "https://marktenmeer.nl/markt/rommelmarkt-bij-wijkvereniging-groeneweg-17-januari-2027/"
     },
     {
       "id": "mm-winterbraderie-27-december-2026",
@@ -322,14 +302,24 @@
       "url": "https://marktenmeer.nl/markt/winterbraderie-27-december-2026/"
     },
     {
-      "id": "mm-supervlooi-26-december-2026",
-      "title": "Supervlooi Leeuwarden – 26 december 2026",
+      "id": "mm-bricabracinhetbos-17-januari-2027",
+      "title": "Rommelmarkt Bricabracinhetbos Zeist – 17 januari 2027",
       "category": "markt",
       "lat": 52.75180122,
       "lon": 5.96778501,
-      "date": "2026-12-26T09:00:00+01:00",
+      "date": "2027-01-17T14:30:00+01:00",
       "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/supervlooi-26-december-2026/"
+      "url": "https://marktenmeer.nl/markt/bricabracinhetbos-17-januari-2027/"
+    },
+    {
+      "id": "mm-vlooienmarkt-sporthal-in-de-bandert-echt-17-januari-2027",
+      "title": "Vlooienmarkt Echt – 17 januari 2027",
+      "category": "markt",
+      "lat": 52.75180122,
+      "lon": 5.96778501,
+      "date": "2027-01-17T09:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/vlooienmarkt-sporthal-in-de-bandert-echt-17-januari-2027/"
     },
     {
       "id": "mm-wintermarkt-brasserie-dune-vrouwenpolder-29-december-2026",
@@ -402,16 +392,6 @@
       "url": "https://marktenmeer.nl/markt/vlooienmarkt-heemstede-3-januari-2027/"
     },
     {
-      "id": "mm-mega-kerst-snuffelmarkt-autotron-rosmalen-26-december-2026",
-      "title": "Mega Kerst Snuffelmarkt Autotron Rosmalen – 26 december 2026",
-      "category": "markt",
-      "lat": 52.75180122,
-      "lon": 5.96778501,
-      "date": "2026-12-26T09:00:00+01:00",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/mega-kerst-snuffelmarkt-autotron-rosmalen-26-december-2026/"
-    },
-    {
       "id": "mm-korenfestival-2-januari-2027",
       "title": "Korenfestival Purmerend – 2 januari 2027",
       "category": "evenement",
@@ -442,6 +422,26 @@
       "url": "https://marktenmeer.nl/markt/munten-postzegel-beurs-10-januari-2027/"
     },
     {
+      "id": "mm-trouwbeurs-event-bij-hoeve-1827-17-januari-2027",
+      "title": "Trouwbeurs Hoeve 1827 Oirschot – 17 januari 2027",
+      "category": "evenement",
+      "lat": 52.75180122,
+      "lon": 5.96778501,
+      "date": "2027-01-17T11:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/trouwbeurs-event-bij-hoeve-1827-17-januari-2027/"
+    },
+    {
+      "id": "mm-mega-snuffelmarkt-breda-17-januari-2027",
+      "title": "Mega Snuffelmarkt Breda – 17 januari 2027",
+      "category": "markt",
+      "lat": 52.75180122,
+      "lon": 5.96778501,
+      "date": "2027-01-17T09:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/mega-snuffelmarkt-breda-17-januari-2027/"
+    },
+    {
       "id": "mm-snuffelmarkt-brabanthallen-den-bosch-mega-editie-hal-67-10-januari-2027",
       "title": "Snuffelmarkt Brabanthallen Den Bosch – 10 januari 2027",
       "category": "markt",
@@ -452,44 +452,14 @@
       "url": "https://marktenmeer.nl/markt/snuffelmarkt-brabanthallen-den-bosch-mega-editie-hal-67-10-januari-2027/"
     },
     {
-      "id": "mm-kerst-platen-en-cd-markt-westerlo-26-december-2026",
-      "title": "Kerst platen en cd markt Westerlo – 26 en 27 december 2026",
+      "id": "mm-vlooienmarkt-de-emergohal-17-januari-2027",
+      "title": "Vlooienmarkt de Emergohal Amstelveen – 17 januari 2027",
       "category": "markt",
       "lat": 52.75180122,
       "lon": 5.96778501,
-      "date": "2026-12-26T10:00:00+01:00",
+      "date": "2027-01-17T09:00:00+01:00",
       "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/kerst-platen-en-cd-markt-westerlo-26-december-2026/"
-    },
-    {
-      "id": "mm-boeken-antiek-markt-26-december-2026",
-      "title": "Boeken & Antiek Markt Brussel – 26 december 2026",
-      "category": "markt",
-      "lat": 52.71465059,
-      "lon": 6.48110193,
-      "date": "2026-12-26",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/boeken-antiek-markt-26-december-2026/"
-    },
-    {
-      "id": "mm-rommelmarkt-sint-truiden-26-december-2026",
-      "title": "Rommelmarkt Sint-Truiden – 26 december 2026",
-      "category": "markt",
-      "lat": 52.75180122,
-      "lon": 5.96778501,
-      "date": "2026-12-26",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/rommelmarkt-sint-truiden-26-december-2026/"
-    },
-    {
-      "id": "mm-winterdorp-meise-26-december-2026",
-      "title": "Winterdorp Meise – 26 & 27 december 2026",
-      "category": "markt",
-      "lat": 52.75180122,
-      "lon": 5.96778501,
-      "date": "2026-12-26T10:00:00+01:00",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/winterdorp-meise-26-december-2026/"
+      "url": "https://marktenmeer.nl/markt/vlooienmarkt-de-emergohal-17-januari-2027/"
     },
     {
       "id": "mm-vlooienmarkt-leiderdorp-27-december-2026",
@@ -512,16 +482,6 @@
       "url": "https://marktenmeer.nl/markt/boekenbeurs-30-december-2026/"
     },
     {
-      "id": "mm-rommelbeurs-antiek-en-brocante-wieze-26-december-2026",
-      "title": "Rommelbeurs (Antiek en Brocante) Wieze – 26 december 2026",
-      "category": "markt",
-      "lat": 52.75180122,
-      "lon": 5.96778501,
-      "date": "2026-12-26T10:00:00+01:00",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/rommelbeurs-antiek-en-brocante-wieze-26-december-2026/"
-    },
-    {
       "id": "mm-antiek-brocante-rommelmarkt-indoor-outdoor-molecule-vichte-27-december-2026",
       "title": "Antiek- en Brocantemarkt Molecule Vichte (Anzegem) – 27 december 2026",
       "category": "markt",
@@ -540,6 +500,16 @@
       "date": "2027-01-10T09:30:00+01:00",
       "source": "marktenmeer.nl",
       "url": "https://marktenmeer.nl/markt/vlooinmarkt-sporthal-de-kreek-10-januari-2027/"
+    },
+    {
+      "id": "mm-rommelmarkt-grote-markt-halle-17-januari-2027",
+      "title": "Rommelmarkt Grote Markt Halle – 17 januari 2027",
+      "category": "markt",
+      "lat": 52.75180122,
+      "lon": 5.96778501,
+      "date": "2027-01-17T08:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/rommelmarkt-grote-markt-halle-17-januari-2027/"
     },
     {
       "id": "mm-2de-cosy-fair-waregem-kersthappening-27-december-2026",
@@ -592,26 +562,6 @@
       "url": "https://marktenmeer.nl/markt/brussels-vintage-market-3-januari-2027/"
     },
     {
-      "id": "mm-kerstmarkt-eindejaarsshoppingsmarkt-26-december-2026",
-      "title": "Kerstmarkt Eindejaarsshoppingsmarkt Ledegem – 26-27 december 2026",
-      "category": "markt",
-      "lat": 52.75180122,
-      "lon": 5.96778501,
-      "date": "2026-12-26T16:00:00+01:00",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/kerstmarkt-eindejaarsshoppingsmarkt-26-december-2026/"
-    },
-    {
-      "id": "mm-wintermarkt-bij-museum-hoeksche-waard-26-december-2026",
-      "title": "Wintermarkt bij Museum Hoeksche Waard Heinenoord – 26 december 2026",
-      "category": "markt",
-      "lat": 51.8246516,
-      "lon": 4.47556305,
-      "date": "2026-12-26T13:00:00+01:00",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/wintermarkt-bij-museum-hoeksche-waard-26-december-2026/"
-    },
-    {
       "id": "mm-snuffelmarkt-veerplein-3-januari-2027",
       "title": "Snuffelmarkt Veerplein Vlaardingen – 3 januari 2027",
       "category": "markt",
@@ -622,6 +572,16 @@
       "url": "https://marktenmeer.nl/markt/snuffelmarkt-veerplein-3-januari-2027/"
     },
     {
+      "id": "mm-snuffelmarkt-veerplein-vlaardingen-17-januari-2027",
+      "title": "Snuffelmarkt Veerplein Vlaardingen – 17 januari 2027",
+      "category": "markt",
+      "lat": 51.91023065,
+      "lon": 4.34030195,
+      "date": "2027-01-17T12:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/snuffelmarkt-veerplein-vlaardingen-17-januari-2027/"
+    },
+    {
       "id": "mm-platen-cd-beurs-winter-editie-10-januari-2027",
       "title": "Platen & CD Beurs Winter Editie Ommen – 10 januari 2027",
       "category": "evenement",
@@ -630,16 +590,6 @@
       "date": "2027-01-10T13:00:00+01:00",
       "source": "marktenmeer.nl",
       "url": "https://marktenmeer.nl/markt/platen-cd-beurs-winter-editie-10-januari-2027/"
-    },
-    {
-      "id": "mm-platenbeurs-geel-26-december-2026",
-      "title": "Platenbeurs Geel – 26 december 2026",
-      "category": "markt",
-      "lat": 52.75180122,
-      "lon": 5.96778501,
-      "date": "2026-12-26T14:00:00+01:00",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/platenbeurs-geel-26-december-2026/"
     },
     {
       "id": "mm-platenbeurs-uitgeest-27-december-2026",
@@ -720,6 +670,66 @@
       "date": "2027-01-03T11:00:00+01:00",
       "source": "marktenmeer.nl",
       "url": "https://marktenmeer.nl/markt/gezellige-luikse-markt-3-januari-2027/"
+    },
+    {
+      "id": "mm-vinyl-record-market-the-vinyl-countdown-27-december-2026",
+      "title": "Vinyl Record Market Amsterdam – 27 december 2026",
+      "category": "evenement",
+      "lat": 52.75180122,
+      "lon": 5.96778501,
+      "date": "2026-12-27T11:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/vinyl-record-market-the-vinyl-countdown-27-december-2026/"
+    },
+    {
+      "id": "mm-midwinterfair-27-december-2026",
+      "title": "Midwinterfair Lievelde – 27 december 2026",
+      "category": "markt",
+      "lat": 52.75180122,
+      "lon": 5.96778501,
+      "date": "2026-12-27T11:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/midwinterfair-27-december-2026/"
+    },
+    {
+      "id": "mm-wintermarkt-27-december-2026",
+      "title": "Wintermarkt Vuren – 27 december 2026",
+      "category": "markt",
+      "lat": 51.84097929,
+      "lon": 5.06133081,
+      "date": "2026-12-27T11:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/wintermarkt-27-december-2026/"
+    },
+    {
+      "id": "mm-vlooien-curiosa-en-verzamelmarkt-27-december-2026",
+      "title": "Vlooien- Curiosa- en Verzamelmarkt Enschede – 27 december 2026",
+      "category": "markt",
+      "lat": 52.21764291,
+      "lon": 6.897952,
+      "date": "2026-12-27T12:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/vlooien-curiosa-en-verzamelmarkt-27-december-2026/"
+    },
+    {
+      "id": "mm-vinyl-cafe-shop-27-december-2026",
+      "title": "Vinyl Café & Shop Utrecht – 27 t/m 29 december 2026",
+      "category": "evenement",
+      "lat": 52.08725381,
+      "lon": 5.10087721,
+      "date": "2026-12-27",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/vinyl-cafe-shop-27-december-2026/"
+    },
+    {
+      "id": "mm-evenementenhal-hardenberg-vlooienmarkt-27-december-2026",
+      "title": "Evenementenhal Hardenberg – vlooienmarkt en braderie in Hardenberg (27 december 2026)",
+      "category": "braderie",
+      "lat": 52.58564096,
+      "lon": 6.57413563,
+      "date": "2026-12-27T10:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/evenementenhal-hardenberg-vlooienmarkt-27-december-2026/"
     }
   ]
 }

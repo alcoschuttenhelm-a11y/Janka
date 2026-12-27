@@ -10214,5 +10214,41 @@
   "Schiedam Centrum, Schiedam": {
     "lat": 51.92675598,
     "lon": 4.38526221
+  },
+  "Zaal Brielpoort, Deinze": {
+    "lat": 52.75180122,
+    "lon": 5.96778501
+  },
+  "Sporthal In De Bandert, Echt": {
+    "lat": 52.75180122,
+    "lon": 5.96778501
+  },
+  "Hoeve 1827, Oirschot": {
+    "lat": 52.75180122,
+    "lon": 5.96778501
+  },
+  "Evenementenhal Breepark, Breda": {
+    "lat": 52.75180122,
+    "lon": 5.96778501
+  },
+  "Grote Markt, Halle (BE)": {
+    "lat": 52.75180122,
+    "lon": 5.96778501
+  },
+  "De Hallen Amsterdam, Amsterdam": {
+    "lat": 52.75180122,
+    "lon": 5.96778501
+  },
+  "Erve Kots, Lievelde": {
+    "lat": 52.75180122,
+    "lon": 5.96778501
+  },
+  "Fort Vuren, Vuren": {
+    "lat": 51.84097929,
+    "lon": 5.06133081
+  },
+  "Jaarbeurs, Grand Café Speys, Utrecht": {
+    "lat": 52.08725381,
+    "lon": 5.10087721
   }
 }
