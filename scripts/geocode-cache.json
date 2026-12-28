@@ -10254,5 +10254,41 @@
   "Van Hattum'uus, Ellewoutsdijk": {
     "lat": 52.75180122,
     "lon": 5.96778501
+  },
+  "De kleine Rinck, Anderlecht (BE)": {
+    "lat": 52.75180122,
+    "lon": 5.96778501
+  },
+  "Bornsestraat 14, Weerselo": {
+    "lat": 52.353473,
+    "lon": 6.83273096
+  },
+  "Melter en Wolwever, Lieshout": {
+    "lat": 51.52091144,
+    "lon": 5.60006551
+  },
+  "Mecc Maastricht, Maastricht": {
+    "lat": 50.84027484,
+    "lon": 5.71271705
+  },
+  "Parking Carrefour Auderghem, Oudergem": {
+    "lat": 52.75180122,
+    "lon": 5.96778501
+  },
+  "Zaal Skala, Kalken (BE)": {
+    "lat": 52.75180122,
+    "lon": 5.96778501
+  },
+  "Mamadepot (achterkant gebouw - tegenover De Krop), Kampen": {
+    "lat": 52.75180122,
+    "lon": 5.96778501
+  },
+  "Duin en Zee, Oostende (BE) (kust)": {
+    "lat": 52.26299026,
+    "lon": 4.46273618
+  },
+  "Aristoshal, Amsterdam": {
+    "lat": 52.75180122,
+    "lon": 5.96778501
   }
 }
