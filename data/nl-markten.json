@@ -1,16 +1,6 @@
 {
-  "generatedAt": "2026-12-28T10:57:42.998Z",
+  "generatedAt": "2026-12-29T10:32:21.881Z",
   "events": [
-    {
-      "id": "mm-lichtjes-kerstmarkt-oosterend-28-december-2026",
-      "title": "Lichtjes Kerstmarkt Oosterend – 28 december 2026",
-      "category": "markt",
-      "lat": 53.38144964,
-      "lon": 5.49308401,
-      "date": "2026-12-28T15:00:00+01:00",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/lichtjes-kerstmarkt-oosterend-28-december-2026/"
-    },
     {
       "id": "mm-rommelmarkt-parking-ambulance-dienst-in-ramsel-29-december-2026",
       "title": "Rommelmarkt Parking Ambulance Dienst in Ramsel – 29 december 2026",
@@ -512,6 +502,16 @@
       "url": "https://marktenmeer.nl/markt/gezellige-rommelmarkt-16-januari-2027/"
     },
     {
+      "id": "mm-de-kleine-rinck-ruimte-open-voor-de-jaarmarkt-van-anderlecht-19-januari-2027",
+      "title": "Rommelmarkt De kleine Rinck Anderlecht – 19 januari 2027",
+      "category": "markt",
+      "lat": 52.75180122,
+      "lon": 5.96778501,
+      "date": "2027-01-19T10:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/de-kleine-rinck-ruimte-open-voor-de-jaarmarkt-van-anderlecht-19-januari-2027/"
+    },
+    {
       "id": "mm-de-kleine-rinck-ruimte-open-voor-de-jaarmarkt-van-anderlecht-29-december-2026",
       "title": "Rommelmarkt Anderlecht – 29 december 2026",
       "category": "markt",
@@ -660,6 +660,16 @@
       "date": "2027-01-03T12:00:00+01:00",
       "source": "marktenmeer.nl",
       "url": "https://marktenmeer.nl/markt/tweedehands-kans-real-life-vinted-markt-3-januari-2027/"
+    },
+    {
+      "id": "mm-wintermarkt-de-koog-29-december-2026",
+      "title": "Wintermarkt De Koog – 29 t/m 30 december 2026",
+      "category": "markt",
+      "lat": 53.09556254,
+      "lon": 4.76447014,
+      "date": "2026-12-29T12:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/wintermarkt-de-koog-29-december-2026/"
     }
   ]
 }
