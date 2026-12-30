@@ -1,26 +1,6 @@
 {
-  "generatedAt": "2026-12-29T10:32:21.881Z",
+  "generatedAt": "2026-12-30T10:24:30.352Z",
   "events": [
-    {
-      "id": "mm-rommelmarkt-parking-ambulance-dienst-in-ramsel-29-december-2026",
-      "title": "Rommelmarkt Parking Ambulance Dienst in Ramsel – 29 december 2026",
-      "category": "markt",
-      "lat": 52.75180122,
-      "lon": 5.96778501,
-      "date": "2026-12-29T07:30:00+01:00",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/rommelmarkt-parking-ambulance-dienst-in-ramsel-29-december-2026/"
-    },
-    {
-      "id": "mm-winterfair-landal-esonstad-29-december-2026",
-      "title": "AFGELAST: Winterfair Landal Esonstad – Anjum – Dinsdag 29 december 2026",
-      "category": "evenement",
-      "lat": 53.23170502,
-      "lon": 5.61631209,
-      "date": "2026-12-29T12:00:00+01:00",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/winterfair-landal-esonstad-29-december-2026/"
-    },
     {
       "id": "mm-vlooienmarkt-drunen-3-januari-2027",
       "title": "Vlooienmarkt Drunen – 3 januari 2027",
@@ -200,26 +180,6 @@
       "date": "2027-01-17T09:00:00+01:00",
       "source": "marktenmeer.nl",
       "url": "https://marktenmeer.nl/markt/vlooienmarkt-sporthal-in-de-bandert-echt-17-januari-2027/"
-    },
-    {
-      "id": "mm-wintermarkt-brasserie-dune-vrouwenpolder-29-december-2026",
-      "title": "Wintermarkt Brasserie Dune Vrouwenpolder – 29 & 30 december 2026",
-      "category": "markt",
-      "lat": 51.58564935,
-      "lon": 3.61776208,
-      "date": "2026-12-29T12:00:00+01:00",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/wintermarkt-brasserie-dune-vrouwenpolder-29-december-2026/"
-    },
-    {
-      "id": "mm-w-g-van-de-hulst-dag-29-december-2026",
-      "title": "W.G. van de Hulst dag Hasselt – 29 december 2026",
-      "category": "evenement",
-      "lat": 52.58016863,
-      "lon": 6.10586942,
-      "date": "2026-12-29",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/w-g-van-de-hulst-dag-29-december-2026/"
     },
     {
       "id": "mm-ij-hallen-vlooienmarkt-9-januari-2027",
@@ -432,6 +392,16 @@
       "url": "https://marktenmeer.nl/markt/bazaar-open-hof-6-januari-2027/"
     },
     {
+      "id": "mm-bazaar-open-hof-ommoord-20-januari-2027",
+      "title": "Bazaar Open Hof Ommoord Rotterdam – 20 januari 2027",
+      "category": "evenement",
+      "lat": 52.33098807,
+      "lon": 5.54325884,
+      "date": "2027-01-20T09:30:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/bazaar-open-hof-ommoord-20-januari-2027/"
+    },
+    {
       "id": "mm-rommelmarkt-in-wijkcentrum-pannenschuur-10-januari-2027",
       "title": "Rommelmarkt Oisterwijk – 10 januari 2027",
       "category": "markt",
@@ -510,16 +480,6 @@
       "date": "2027-01-19T10:00:00+01:00",
       "source": "marktenmeer.nl",
       "url": "https://marktenmeer.nl/markt/de-kleine-rinck-ruimte-open-voor-de-jaarmarkt-van-anderlecht-19-januari-2027/"
-    },
-    {
-      "id": "mm-de-kleine-rinck-ruimte-open-voor-de-jaarmarkt-van-anderlecht-29-december-2026",
-      "title": "Rommelmarkt Anderlecht – 29 december 2026",
-      "category": "markt",
-      "lat": 52.75180122,
-      "lon": 5.96778501,
-      "date": "2026-12-29T10:00:00+01:00",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/de-kleine-rinck-ruimte-open-voor-de-jaarmarkt-van-anderlecht-29-december-2026/"
     },
     {
       "id": "mm-weerselose-markt-16-januari-2027",
@@ -662,14 +622,24 @@
       "url": "https://marktenmeer.nl/markt/tweedehands-kans-real-life-vinted-markt-3-januari-2027/"
     },
     {
-      "id": "mm-wintermarkt-de-koog-29-december-2026",
-      "title": "Wintermarkt De Koog – 29 t/m 30 december 2026",
-      "category": "markt",
-      "lat": 53.09556254,
-      "lon": 4.76447014,
-      "date": "2026-12-29T12:00:00+01:00",
+      "id": "mm-antiek-en-brocante-ieper-brocante-van-a-tot-z-18-januari-2027",
+      "title": "Antiek en Brocante Ieper: Brocante van A tot Z – 18 januari 2027",
+      "category": "evenement",
+      "lat": 52.75180122,
+      "lon": 5.96778501,
+      "date": "2027-01-18T14:00:00+01:00",
       "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/wintermarkt-de-koog-29-december-2026/"
+      "url": "https://marktenmeer.nl/markt/antiek-en-brocante-ieper-brocante-van-a-tot-z-18-januari-2027/"
+    },
+    {
+      "id": "mm-antiek-en-brocantemarkt-de-vrije-met-9-januari-2027",
+      "title": "Antiek- en brocantemarkt De Vrije Met Halle-Booienhoven – 9 januari 2027",
+      "category": "markt",
+      "lat": 52.75180122,
+      "lon": 5.96778501,
+      "date": "2027-01-09T10:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/antiek-en-brocantemarkt-de-vrije-met-9-januari-2027/"
     }
   ]
 }
