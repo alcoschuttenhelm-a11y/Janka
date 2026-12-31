@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T10:24:30.352Z",
+  "generatedAt": "2026-12-31T10:19:43.410Z",
   "events": [
     {
       "id": "mm-vlooienmarkt-drunen-3-januari-2027",
@@ -290,16 +290,6 @@
       "date": "2027-01-17T09:00:00+01:00",
       "source": "marktenmeer.nl",
       "url": "https://marktenmeer.nl/markt/vlooienmarkt-de-emergohal-17-januari-2027/"
-    },
-    {
-      "id": "mm-boekenbeurs-30-december-2026",
-      "title": "Boekenbeurs Venlo – 30 december 2026, 2 en 3 januari 2027",
-      "category": "evenement",
-      "lat": 52.75180122,
-      "lon": 5.96778501,
-      "date": "2026-12-30",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/boekenbeurs-30-december-2026/"
     },
     {
       "id": "mm-vlooinmarkt-sporthal-de-kreek-10-januari-2027",
@@ -640,6 +630,26 @@
       "date": "2027-01-09T10:00:00+01:00",
       "source": "marktenmeer.nl",
       "url": "https://marktenmeer.nl/markt/antiek-en-brocantemarkt-de-vrije-met-9-januari-2027/"
+    },
+    {
+      "id": "mm-con-nxt-verzamelbeurs-roelofarendsveen-2-januari-2027",
+      "title": "CON-NXT Verzamelbeurs Roelofarendsveen – 2 & 3 januari",
+      "category": "evenement",
+      "lat": 52.75180122,
+      "lon": 5.96778501,
+      "date": "2027-01-02T10:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/con-nxt-verzamelbeurs-roelofarendsveen-2-januari-2027/"
+    },
+    {
+      "id": "mm-waadhoekster-woarteldagen-15-januari-2027",
+      "title": "Waadhoekster Woarteldagen Minnertsga – 15 en 16 januari 2027",
+      "category": "markt",
+      "lat": 53.25773524,
+      "lon": 5.60916318,
+      "date": "2027-01-15T15:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/waadhoekster-woarteldagen-15-januari-2027/"
     }
   ]
 }
