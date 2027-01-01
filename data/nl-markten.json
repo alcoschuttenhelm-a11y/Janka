@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T10:19:43.410Z",
+  "generatedAt": "2027-01-01T10:46:46.542Z",
   "events": [
     {
       "id": "mm-vlooienmarkt-drunen-3-januari-2027",
@@ -650,6 +650,46 @@
       "date": "2027-01-15T15:00:00+01:00",
       "source": "marktenmeer.nl",
       "url": "https://marktenmeer.nl/markt/waadhoekster-woarteldagen-15-januari-2027/"
+    },
+    {
+      "id": "mm-markt-in-maarssendorp-10-januari-2027",
+      "title": "Rommelmarkt in Maarssen – 10 januari 2027",
+      "category": "markt",
+      "lat": 52.75180122,
+      "lon": 5.96778501,
+      "date": "2027-01-10T11:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/markt-in-maarssendorp-10-januari-2027/"
+    },
+    {
+      "id": "mm-gezellige-overdekte-vlooienmarkt-3-januari-2027",
+      "title": "Gezellige overdekte vlooienmarkt Kiel-windeweer – 3 januari 2027",
+      "category": "markt",
+      "lat": 53.11203043,
+      "lon": 6.77425439,
+      "date": "2027-01-03T10:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/gezellige-overdekte-vlooienmarkt-3-januari-2027/"
+    },
+    {
+      "id": "mm-gezellige-overdekte-vlooienmarkt-10-januari-2027",
+      "title": "Gezellige overdekte vlooienmarkt Kiel-windeweer – 10 januari 2027",
+      "category": "markt",
+      "lat": 53.11203043,
+      "lon": 6.77425439,
+      "date": "2027-01-10T10:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/gezellige-overdekte-vlooienmarkt-10-januari-2027/"
+    },
+    {
+      "id": "mm-gezellige-overdekte-vlooienmarkt-17-januari-2027",
+      "title": "Gezellige overdekte vlooienmarkt Kiel-windeweer – 17 januari 2027",
+      "category": "markt",
+      "lat": 53.11203043,
+      "lon": 6.77425439,
+      "date": "2027-01-17T10:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/gezellige-overdekte-vlooienmarkt-17-januari-2027/"
     }
   ]
 }
