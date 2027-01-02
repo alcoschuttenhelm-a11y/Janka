@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T10:46:46.542Z",
+  "generatedAt": "2027-01-02T09:58:59.939Z",
   "events": [
     {
       "id": "mm-vlooienmarkt-drunen-3-januari-2027",
@@ -122,6 +122,16 @@
       "url": "https://marktenmeer.nl/markt/vlooienmarkt-wormer-17-januari-2027/"
     },
     {
+      "id": "mm-antiek-rommelmarkt-te-merelbeke-23-januari-2027",
+      "title": "Antiek & Rommelmarkt te Merelbeke – 23 en 24 januari 2027",
+      "category": "markt",
+      "lat": 52.75180122,
+      "lon": 5.96778501,
+      "date": "2027-01-23T09:30:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/antiek-rommelmarkt-te-merelbeke-23-januari-2027/"
+    },
+    {
       "id": "mm-binnenrommelmarkt-harderwijk-16-januari-2027",
       "title": "Binnenrommelmarkt Harderwijk – 16 januari 2027",
       "category": "markt",
@@ -182,6 +192,16 @@
       "url": "https://marktenmeer.nl/markt/vlooienmarkt-sporthal-in-de-bandert-echt-17-januari-2027/"
     },
     {
+      "id": "mm-multiculturele-beurs-23-januari-2027",
+      "title": "Multiculturele Beurs Grobbendonk – 23 januari 2027",
+      "category": "evenement",
+      "lat": 52.75180122,
+      "lon": 5.96778501,
+      "date": "2027-01-23T10:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/multiculturele-beurs-23-januari-2027/"
+    },
+    {
       "id": "mm-ij-hallen-vlooienmarkt-9-januari-2027",
       "title": "IJ-Hallen Vlooienmarkt Amsterdam – 9 en 10 januari 2027",
       "category": "markt",
@@ -220,6 +240,16 @@
       "date": "2027-01-03T09:30:00+01:00",
       "source": "marktenmeer.nl",
       "url": "https://marktenmeer.nl/markt/vlooienmarkt-heemstede-3-januari-2027/"
+    },
+    {
+      "id": "mm-winterfest-op-tiengemeten-23-januari-2027",
+      "title": "Winterfest op Tiengemeten – 23 januari 2027",
+      "category": "markt",
+      "lat": 52.31627647,
+      "lon": 4.8685372,
+      "date": "2027-01-23T10:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/winterfest-op-tiengemeten-23-januari-2027/"
     },
     {
       "id": "mm-korenfestival-2-januari-2027",
@@ -262,6 +292,16 @@
       "url": "https://marktenmeer.nl/markt/trouwbeurs-event-bij-hoeve-1827-17-januari-2027/"
     },
     {
+      "id": "mm-ij-hallen-de-grootste-vlooienmarkt-van-europa-23-januari-2027",
+      "title": "Vlooienmarkt IJ-Hallen Amsterdam – 23 en 24 januari 2027",
+      "category": "markt",
+      "lat": 52.75180122,
+      "lon": 5.96778501,
+      "date": "2027-01-23",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/ij-hallen-de-grootste-vlooienmarkt-van-europa-23-januari-2027/"
+    },
+    {
       "id": "mm-mega-snuffelmarkt-breda-17-januari-2027",
       "title": "Mega Snuffelmarkt Breda – 17 januari 2027",
       "category": "markt",
@@ -292,6 +332,16 @@
       "url": "https://marktenmeer.nl/markt/vlooienmarkt-de-emergohal-17-januari-2027/"
     },
     {
+      "id": "mm-brocante-dhiver-op-kasteel-geldrop-23-januari-2027",
+      "title": "Brocante D’Hiver Op Kasteel Geldrop – 23 en 24 januari 2027",
+      "category": "evenement",
+      "lat": 51.43127471,
+      "lon": 5.58756033,
+      "date": "2027-01-23T10:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/brocante-dhiver-op-kasteel-geldrop-23-januari-2027/"
+    },
+    {
       "id": "mm-vlooinmarkt-sporthal-de-kreek-10-januari-2027",
       "title": "Vlooienmarkt Zwaag – 10 januari 2027",
       "category": "markt",
@@ -300,6 +350,16 @@
       "date": "2027-01-10T09:30:00+01:00",
       "source": "marktenmeer.nl",
       "url": "https://marktenmeer.nl/markt/vlooinmarkt-sporthal-de-kreek-10-januari-2027/"
+    },
+    {
+      "id": "mm-boerenstreekmarkt-treemter-balk-23-januari-2027",
+      "title": "Boerenstreekmarkt Treemter Balk – 23 januari 2027",
+      "category": "markt",
+      "lat": 52.75180122,
+      "lon": 5.96778501,
+      "date": "2027-01-23T11:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/boerenstreekmarkt-treemter-balk-23-januari-2027/"
     },
     {
       "id": "mm-rommelmarkt-grote-markt-halle-17-januari-2027",
@@ -562,16 +622,6 @@
       "url": "https://marktenmeer.nl/markt/kbbc-sparta-laarne-rommelmarkt-17-januari-2027/"
     },
     {
-      "id": "mm-mamadepot-gezellig-en-duurzaam-winkelen-2de-hands-baby-en-kinderkleding-speelgoed-1-januari-2027",
-      "title": "Mamadepot binnenrommelmarkt Kampenhout – 1 januari 2027",
-      "category": "markt",
-      "lat": 52.75180122,
-      "lon": 5.96778501,
-      "date": "2027-01-01T15:00:00+01:00",
-      "source": "marktenmeer.nl",
-      "url": "https://marktenmeer.nl/markt/mamadepot-gezellig-en-duurzaam-winkelen-2de-hands-baby-en-kinderkleding-speelgoed-1-januari-2027/"
-    },
-    {
       "id": "mm-rommelmarkt-oostende-17-januari-2027",
       "title": "Rommelmarkt Oostende – 17 januari 2027",
       "category": "markt",
@@ -690,6 +740,226 @@
       "date": "2027-01-17T10:00:00+01:00",
       "source": "marktenmeer.nl",
       "url": "https://marktenmeer.nl/markt/gezellige-overdekte-vlooienmarkt-17-januari-2027/"
+    },
+    {
+      "id": "mm-nieuw-jaar-nieuwe-rommelmarkt-17-januari-2027",
+      "title": "Nieuw jaar nieuwe rommelmarkt Oisterwijk – 17 januari 2027",
+      "category": "markt",
+      "lat": 52.75180122,
+      "lon": 5.96778501,
+      "date": "2027-01-17T09:30:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/nieuw-jaar-nieuwe-rommelmarkt-17-januari-2027/"
+    },
+    {
+      "id": "mm-rommelmarkt-wijkhuis-de-wieken-10-januari-2027",
+      "title": "Rommelmarkt wijkhuis De Wieken Roosendaal – 10 januari 2027",
+      "category": "markt",
+      "lat": 52.75180122,
+      "lon": 5.96778501,
+      "date": "2027-01-10T10:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/rommelmarkt-wijkhuis-de-wieken-10-januari-2027/"
+    },
+    {
+      "id": "mm-algemene-verzamelbeurs-in-alblasserdam-9-januari-2027",
+      "title": "Algemene verzamelbeurs Alblasserdam – 9 januari 2027",
+      "category": "evenement",
+      "lat": 52.75180122,
+      "lon": 5.96778501,
+      "date": "2027-01-09T11:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/algemene-verzamelbeurs-in-alblasserdam-9-januari-2027/"
+    },
+    {
+      "id": "mm-de-witte-rommelmarkt-2-januari-2027",
+      "title": "De Witte Rommelmarkt Heinenoord – 2 januari 2027",
+      "category": "markt",
+      "lat": 52.75180122,
+      "lon": 5.96778501,
+      "date": "2027-01-02T07:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/de-witte-rommelmarkt-2-januari-2027/"
+    },
+    {
+      "id": "mm-vlooienmarkt-eelde-10-januari-2027",
+      "title": "Vlooienmarkt Eelde – 10 januari 2027",
+      "category": "markt",
+      "lat": 53.13060127,
+      "lon": 6.57415851,
+      "date": "2027-01-10T10:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/vlooienmarkt-eelde-10-januari-2027/"
+    },
+    {
+      "id": "mm-vlooienmarkt-zondag-17-januari-17-januari-2027",
+      "title": "Vlooienmarkt Sneek – 17 januari 2027",
+      "category": "markt",
+      "lat": 52.75180122,
+      "lon": 5.96778501,
+      "date": "2027-01-17T10:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/vlooienmarkt-zondag-17-januari-17-januari-2027/"
+    },
+    {
+      "id": "mm-stadjersmarkt-groningen-17-januari-2027",
+      "title": "Stadjersmarkt Groningen – 17 januari 2027",
+      "category": "braderie",
+      "lat": 52.75180122,
+      "lon": 5.96778501,
+      "date": "2027-01-17T10:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/stadjersmarkt-groningen-17-januari-2027/"
+    },
+    {
+      "id": "mm-rommelmarkt-eglantier-9-januari-2027",
+      "title": "Rommelmarkt Eglantier Veenendaal – 9 januari 2027",
+      "category": "markt",
+      "lat": 52.75180122,
+      "lon": 5.96778501,
+      "date": "2027-01-09T10:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/rommelmarkt-eglantier-9-januari-2027/"
+    },
+    {
+      "id": "mm-rommelmarkt-wijkcentrum-schakel-nijmegen-17-januari-2027",
+      "title": "Rommelmarkt Wijkcentrum Schakel Nijmegen – 17 januari 2027",
+      "category": "markt",
+      "lat": 52.75180122,
+      "lon": 5.96778501,
+      "date": "2027-01-17T11:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/rommelmarkt-wijkcentrum-schakel-nijmegen-17-januari-2027/"
+    },
+    {
+      "id": "mm-bijeenkomst-muntenclub-12-januari-2027",
+      "title": "Bijeenkomst muntenclub Middelburg – 12 januari 2027",
+      "category": "evenement",
+      "lat": 52.75180122,
+      "lon": 5.96778501,
+      "date": "2027-01-12T18:30:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/bijeenkomst-muntenclub-12-januari-2027/"
+    },
+    {
+      "id": "mm-rommelmarkt-en-boedelveiling-manege-de-wilgenhoeve-14-januari-2027",
+      "title": "Rommelmarkt en veiling Augustinusga – 14 januari 2027",
+      "category": "markt",
+      "lat": 52.75180122,
+      "lon": 5.96778501,
+      "date": "2027-01-14T16:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/rommelmarkt-en-boedelveiling-manege-de-wilgenhoeve-14-januari-2027/"
+    },
+    {
+      "id": "mm-gezellige-rommel-brocante-en-curiosa-markt-zowel-overdekt-als-buiten-5-januari-2027",
+      "title": "Rommelmarkt, Brocante- en Curiosamarkt Ramsel – 5 januari 2027",
+      "category": "markt",
+      "lat": 52.75180122,
+      "lon": 5.96778501,
+      "date": "2027-01-05T07:30:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/gezellige-rommel-brocante-en-curiosa-markt-zowel-overdekt-als-buiten-5-januari-2027/"
+    },
+    {
+      "id": "mm-antiek-en-brocantemarkt-tongeren-3-januari-2027",
+      "title": "Antiek- en brocantemarkt Tongeren – 3 januari 2027",
+      "category": "markt",
+      "lat": 52.75180122,
+      "lon": 5.96778501,
+      "date": "2027-01-03T07:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/antiek-en-brocantemarkt-tongeren-3-januari-2027/"
+    },
+    {
+      "id": "mm-luchtvaartboekenmarkt-op-maritiem-vliegkamp-de-kooy-2-januari-2027",
+      "title": "Luchtvaartboekenmarkt Den Helder – 2 januari 2027",
+      "category": "markt",
+      "lat": 51.53899704,
+      "lon": 5.22485327,
+      "date": "2027-01-02T10:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/luchtvaartboekenmarkt-op-maritiem-vliegkamp-de-kooy-2-januari-2027/"
+    },
+    {
+      "id": "mm-de-waalwijkse-platenmarkt-23-januari-2027",
+      "title": "De Waalwijkse Platenmarkt Waalwijk – 23 januari 2027",
+      "category": "markt",
+      "lat": 51.68837068,
+      "lon": 5.0645934,
+      "date": "2027-01-23T11:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/de-waalwijkse-platenmarkt-23-januari-2027/"
+    },
+    {
+      "id": "mm-nieuwjaars-binnenrommelmarkt-met-cafetaria-3-januari-2027",
+      "title": "Nieuwjaars Binnenrommelmarkt Overpelt – 3 januari 2027",
+      "category": "markt",
+      "lat": 52.75180122,
+      "lon": 5.96778501,
+      "date": "2027-01-03T09:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/nieuwjaars-binnenrommelmarkt-met-cafetaria-3-januari-2027/"
+    },
+    {
+      "id": "mm-bras-rommelmarkt-16-januari-2027",
+      "title": "Bras Rommelmarkt Mechelen – 16-17 januari 2027",
+      "category": "markt",
+      "lat": 52.75180122,
+      "lon": 5.96778501,
+      "date": "2027-01-16T10:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/bras-rommelmarkt-16-januari-2027/"
+    },
+    {
+      "id": "mm-strip-en-boekenplein-op-het-de-coninckplein-17-januari-2027",
+      "title": "Strip- en Boekenplein Antwerpen – 17 januari 2027",
+      "category": "evenement",
+      "lat": 52.75180122,
+      "lon": 5.96778501,
+      "date": "2027-01-17T10:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/strip-en-boekenplein-op-het-de-coninckplein-17-januari-2027/"
+    },
+    {
+      "id": "mm-rommelmarkt-zwevegem-9-januari-2027",
+      "title": "Rommelmarkt Zwevegem – 9 – 10 januari 2027",
+      "category": "markt",
+      "lat": 52.75180122,
+      "lon": 5.96778501,
+      "date": "2027-01-09T08:30:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/rommelmarkt-zwevegem-9-januari-2027/"
+    },
+    {
+      "id": "mm-goegekregen-rommelmarkt-parking-kinepolis-antwerpen-17-januari-2027",
+      "title": "Goegekregen Rommelmarkt Antwerpen – 17 januari 2027",
+      "category": "markt",
+      "lat": 51.95427899,
+      "lon": 6.26539837,
+      "date": "2027-01-17T09:00:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/goegekregen-rommelmarkt-parking-kinepolis-antwerpen-17-januari-2027/"
+    },
+    {
+      "id": "mm-sunday-markt-sint-truiden-3-januari-2027",
+      "title": "Sunday Markt Sint-Truiden – 3 januari 2027",
+      "category": "markt",
+      "lat": 52.75180122,
+      "lon": 5.96778501,
+      "date": "2027-01-03T06:30:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/sunday-markt-sint-truiden-3-januari-2027/"
+    },
+    {
+      "id": "mm-grote-rommelmarkt-aktiviteitencommissie-vv-hoeve-vooruit-23-januari-2027",
+      "title": "Grote Rommelmarkt Haaksbergen – 23 januari 2027",
+      "category": "markt",
+      "lat": 52.75180122,
+      "lon": 5.96778501,
+      "date": "2027-01-23T09:30:00+01:00",
+      "source": "marktenmeer.nl",
+      "url": "https://marktenmeer.nl/markt/grote-rommelmarkt-aktiviteitencommissie-vv-hoeve-vooruit-23-januari-2027/"
     }
   ]
 }
